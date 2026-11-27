@@ -1,0 +1,275 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.rental-search-section {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    min-height: 30rem;
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+/* ========================================
+   DARK OVERLAY
+======================================== */
+
+.rental-search-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100%;
+
+    padding: 1rem;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.38);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ========================================
+   WHITE SEARCH CARD
+======================================== */
+
+.rental-search-card {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 39rem;
+
+    margin-inline: auto;
+    padding: 2.5rem 2.6rem;
+
+    background: #fff;
+    border-radius: 0.8rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+.rental-search-card h2 {
+    margin: 0 0 1rem;
+
+    font-size: 1.8rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    color: #080808;
+}
+
+/* ========================================
+   FORM
+======================================== */
+
+.rental-search-card form {
+    width: 100%;
+}
+
+.rental-search-card label {
+    display: block;
+    margin-bottom: 0.45rem;
+
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    color: #111;
+}
+
+/* ========================================
+   INPUT AND BUTTON
+======================================== */
+
+.rental-search-input {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.rental-search-input input {
+    flex: 1;
+    min-width: 0;
+
+    height: 2.25rem;
+    padding: 0 0.9rem;
+
+    border: 1px solid #c9c9c9;
+    border-radius: 2rem;
+    outline: none;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.rental-search-input input:focus {
+    border-color: #8050ff;
+}
+
+.rental-search-input button {
+    flex-shrink: 0;
+
+    height: 2.25rem;
+    padding: 0 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    background: #8050ff;
+    border: 1px solid #111;
+
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+
+    cursor: pointer;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #24112d;
+
+    transition: transform 0.3s ease;
+}
+
+.rental-search-input button:hover {
+    transform: translateY(-2px);
+}
+
+.rental-search-input button span {
+    font-size: 0.85rem;
+}
+.rental-search-input button img {
+    height: 0.6rem;
+    width: 0.7rem;
+}
+/* ========================================
+   TABLET - 650px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 650px) {
+
+    .rental-search-section {
+        min-height: 14rem;
+    }
+
+    .rental-search-card {
+        max-width: 36rem;
+    }
+    .rental-search-card h2{
+    font-size: 1.4rem;
+    font-weight: 600;
+    }
+    .rental-search-card label{
+    font-size: 0.9rem;
+    font-weight: 600;
+    }
+}
+
+/* ========================================
+   MOBILE - 450px and below
+======================================== */
+
+@media (max-width: 450px) {
+
+    .rental-search-section {
+        min-height: 16rem;
+        background-position: center;
+    }
+
+    .rental-search-section .rental-search-overlay {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .rental-search-section .rental-search-card {
+        width: 100%;
+        max-width: 100%;
+
+        padding: 1.25rem;
+        margin: 0;
+
+        border-radius: 0.8rem;
+        box-sizing: border-box;
+    }
+
+    /* HEADING */
+
+    .rental-search-section .rental-search-card h2 {
+        font-size: 1.2rem;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+    }
+
+    /* FORM */
+
+    .rental-search-section .rental-search-card form {
+        width: 100%;
+    }
+
+    .rental-search-section .rental-search-card label {
+        font-size: 0.78rem;
+        margin-bottom: 0.45rem;
+    }
+
+    /* INPUT AND BUTTON */
+
+    .rental-search-section .rental-search-input {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0.7rem;
+        width: 100%;
+    }
+
+    .rental-search-section .rental-search-input input {
+        width: 100%;
+        min-width: 0;
+
+        height: 2.5rem;
+        min-height: 2.5rem;
+
+        padding: 0 0.9rem;
+
+        font-size: 0.9rem;
+        box-sizing: border-box;
+    }
+
+    .rental-search-section .rental-search-input button {
+        width: 100%;
+
+        height: 2.5rem;
+        min-height: 2.5rem;
+
+        padding: 0 1rem;
+        font-size: 0.75rem;
+
+        box-sizing: border-box;
+    }
+
+    .rental-search-section .rental-search-input button span {
+        font-size: 0.85rem;
+    }
+}

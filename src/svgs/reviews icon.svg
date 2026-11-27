@@ -1,0 +1,18 @@
+<svg width="34" height="37" viewBox="0 0 34 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1_13701)">
+<rect width="33.6879" height="33.6879" rx="16.8439" fill="#7D52F4" shape-rendering="crispEdges"/>
+<rect x="0.5" y="0.5" width="32.6879" height="32.6879" rx="16.3439" stroke="black" shape-rendering="crispEdges"/>
+<path d="M11.4688 22.2197L22.2202 11.4683M22.2202 22.2197V11.4683H11.4688" stroke-width="2.15029" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<defs>
+<filter id="filter0_d_1_13701" x="0" y="0" width="33.6875" height="36.6877" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_13701"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_13701" result="shape"/>
+</filter>
+</defs>
+</svg>

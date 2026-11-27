@@ -1,0 +1,503 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.reviews-section {
+    width: 100%;
+    box-sizing: border-box;
+    background: #f8f8f8;
+}
+
+.reviews-section > .container {
+    margin-block: 0;
+}
+
+/* INNER CONTAINER */
+
+.reviews-section .reviews-container {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+    padding-block: 6rem;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+/* ========================================
+   LEFT SIDE
+======================================== */
+
+.reviews-section .left-container {
+    padding-top: 0.2rem;
+    min-width: 0;
+}
+
+.reviews-section .left-container h1 {
+    margin: 0 0 1.2rem;
+    font-size: 2.7rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #080808;
+}
+
+.reviews-section .left-container h1 span {
+    color: #8050ff;
+}
+
+.reviews-section .left-container > p {
+    max-width: 420px;
+    margin: 0 0 1.5rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ========================================
+   RATING ROWS
+======================================== */
+
+.reviews-section .rating-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.reviews-section .trustpilot-icon {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.reviews-section .rating-row h2 {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.reviews-section .rating-number {
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #111;
+}
+
+.reviews-section .trustpilot-stars {
+    display: flex;
+    align-items: center;
+    margin-left: 0.3rem;
+}
+
+.reviews-section .google-icon {
+    object-fit: contain;
+}
+
+.reviews-section .google-stars {
+    color: #080808;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.reviews-section .review-count {
+    color: #888;
+    font-family: "Inter", sans-serif;
+    font-size: 0.7rem;
+}
+
+.reviews-section .rating-arrow {
+    width: 29px;
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #8050ff;
+    border: 2px solid #111;
+
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* ========================================
+   RIGHT SIDE
+======================================== */
+
+.reviews-section .right-container {
+    min-width: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0rem 1.5rem;
+    align-items: start;
+}
+
+/* ========================================
+   REVIEW CARDS
+======================================== */
+
+.reviews-section .review-card {
+    min-height: 220px;
+    padding: 1.5rem;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fff;
+    border-radius: 15px;
+}
+
+.reviews-section .review-card:nth-child(even) {
+    margin-top: 2.5rem;
+}
+
+.reviews-section .review-stars {
+    color: #ffb62e;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+    margin-bottom: 1.3rem;
+}
+
+.reviews-section .review-text {
+    margin: 0 0 1.5rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: #555;
+}
+
+.reviews-section .review-author {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: auto;
+}
+
+.reviews-section .review-author img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+.reviews-section .review-author h3 {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.reviews-section .reviewicon {
+    width: 2.1rem;
+    height: 2.1rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   TABLET - 650px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 650px) {
+
+    .reviews-section .reviews-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .reviews-section .left-container {
+        width: 100%;
+        max-width: 550px;
+        text-align: center;
+    }
+
+    .reviews-section .left-container h1 {
+        font-size: 2.2rem;
+        line-height: 1.3;
+    }
+
+    .reviews-section .left-container > p {
+        font-size: 0.88rem;
+    }
+
+    .reviews-section .rating-row {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .reviews-section .rating-row h2 {
+        font-size: 0.85rem;
+    }
+
+    .reviews-section .rating-number {
+        font-size: 0.8rem;
+    }
+
+    .reviews-section .right-container {
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .reviews-section .review-card {
+        min-height: 200px;
+        padding: 1.2rem;
+    }
+
+    .reviews-section .review-stars {
+        font-size: 1.05rem;
+    }
+
+    .reviews-section .review-text {
+        font-size: 0.82rem;
+    }
+
+    .reviews-section .review-author h3 {
+        font-size: 0.75rem;
+    }
+}
+
+/* ========================================
+   MOBILE - 351px to 649px
+======================================== */
+
+@media (max-width: 649px) {
+
+    .reviews-section .reviews-container {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        padding-block: 2rem;
+    }
+
+    /* LEFT SIDE */
+
+    .reviews-section .left-container {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        margin-top: 0;
+    }
+
+    .reviews-section .left-container h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+    }
+
+    .reviews-section .left-container > p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        margin-bottom: 1.2rem;
+    }
+
+    /* RATING ROWS */
+
+    .reviews-section .rating-row {
+        justify-content: center;
+        align-items: center;
+        gap: 0.45rem;
+    }
+
+    .reviews-section .rating-row h2 {
+        font-size: 0.8rem;
+    }
+
+    .reviews-section .rating-number {
+        font-size: 0.75rem;
+    }
+
+    .reviews-section .trustpilot-icon {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .reviews-section .google-stars {
+        font-size: 1rem;
+    }
+
+    .reviews-section .review-count {
+        font-size: 0.65rem;
+    }
+
+    .reviews-section .rating-arrow {
+        width: 1.6rem;
+        height: 1.6rem;
+        font-size: 0.8rem;
+    }
+
+    .reviews-section .google-icon {
+        width: 2rem;
+        height: 2rem;
+        margin-left: -1.8rem;
+    }
+
+    /* RIGHT SIDE */
+
+    .reviews-section .right-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .reviews-section .review-card {
+        width: 100%;
+        min-height: 0;
+        padding: 1.2rem;
+        border-radius: 0.75rem;
+    }
+
+    .reviews-section .review-card:nth-child(even) {
+        margin-top: 0;
+    }
+
+    .reviews-section .review-stars {
+        font-size: 1rem;
+        margin-bottom: 0.9rem;
+    }
+
+    .reviews-section .review-text {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+    }
+
+    .reviews-section .review-author {
+        gap: 0.6rem;
+    }
+
+    .reviews-section .review-author img {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .reviews-section .review-author h3 {
+        font-size: 0.75rem;
+    }
+
+    .reviews-section .reviewicon {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 350px and below
+======================================== */
+
+@media (max-width: 350px) {
+
+    .reviews-section .reviews-container {
+        gap: 1.5rem;
+        padding-block: 1.5rem;
+    }
+
+    .reviews-section .left-container h1 {
+        font-size: 1.55rem;
+        line-height: 1.25;
+        margin-bottom: 0.8rem;
+    }
+
+    .reviews-section .left-container > p {
+        font-size: 0.72rem;
+        margin-bottom: 1rem;
+    }
+
+    /* RATING ROWS */
+
+    .reviews-section .rating-row {
+        gap: 0.3rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .reviews-section .rating-row h2 {
+        font-size: 0.68rem;
+    }
+
+    .reviews-section .rating-number {
+        font-size: 0.65rem;
+    }
+
+    .reviews-section .trustpilot-icon {
+        width: 1rem;
+        height: 1rem;
+    }
+
+    .reviews-section .google-icon {
+        width: 1.9rem;
+        height: 1.9rem;
+        margin-left: -1.5rem;
+    }
+
+    .reviews-section .google-stars {
+        font-size: 0.85rem;
+        letter-spacing: 0;
+    }
+
+    .reviews-section .review-count {
+        font-size: 0.58rem;
+    }
+
+    .reviews-section .rating-arrow {
+        width: 1.4rem;
+        height: 1.4rem;
+        font-size: 0.7rem;
+        border-width: 1.5px;
+    }
+
+    /* REVIEW CARDS */
+
+    .reviews-section .right-container {
+        gap: 0.8rem;
+    }
+
+    .reviews-section .review-card {
+        padding: 0.9rem;
+        border-radius: 0.65rem;
+    }
+
+    .reviews-section .review-stars {
+        font-size: 0.85rem;
+        margin-bottom: 0.7rem;
+    }
+
+    .reviews-section .review-text {
+        font-size: 0.68rem;
+        line-height: 1.5;
+        margin-bottom: 0.8rem;
+    }
+
+    .reviews-section .review-author {
+        gap: 0.5rem;
+    }
+
+    .reviews-section .review-author img {
+        width: 1.3rem;
+        height: 1.3rem;
+    }
+
+    .reviews-section .review-author h3 {
+        font-size: 0.65rem;
+    }
+
+    .reviews-section .reviewicon {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+}

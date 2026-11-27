@@ -1,0 +1,526 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.pricing-section {
+    width: 100%;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+/* INNER CONTAINER */
+
+.pricing-container {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.pricing-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.pricing-content h2 {
+    max-width: 34rem;
+    margin: 0 0 1rem;
+
+    font-size: 3rem;
+    line-height: 1.15;
+    color: #080808;
+}
+
+.pricing-content h2 span {
+    display: block;
+    color: #8050ff;
+}
+
+.pricing-description {
+    max-width: 29rem;
+    margin: 0 0 1.2rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #555;
+}
+
+/* ========================================
+   FEATURES
+======================================== */
+
+.pricing-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-bottom: 1.3rem;
+}
+
+.pricing-feature {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+}
+
+.feature-icon {
+    width: 1.9rem;
+    height: 1.9rem;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon img {
+    width: 2.1rem;
+    height: 2.1rem;
+    object-fit: contain;
+}
+
+.pricing-feature p {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #222;
+}
+
+/* ========================================
+   PRICING LINK
+======================================== */
+
+.pricing-link {
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 0.55rem 0.9rem;
+
+    background: #8050ff;
+    border: 1px solid #111;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #24112d;
+
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pricing-link img {
+    /* width: 0.6rem; */
+    height: 0.6rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   RIGHT PRICING OPTIONS
+======================================== */
+
+.pricing-options {
+    width: 100%;
+    max-width: 26rem;
+    padding: 1rem;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   PRICING CARD
+======================================== */
+
+.pricing-card {
+    position: relative;
+
+    width: 100%;
+    min-height: 7.5rem;
+    padding: 0.9rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background: #f4f4f4;
+    border: 1px solid #d4d4d4;
+    border-radius: 0.75rem;
+
+    color: #080808;
+    font-family: "Inter", sans-serif;
+    text-align: left;
+    cursor: pointer;
+
+    box-sizing: border-box;
+    transition: background 0.25s ease, border 0.25s ease;
+}
+
+/* ========================================
+   PLAN TOP
+======================================== */
+
+.plan-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan-duration {
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.plan-radio {
+    width: 0.9rem;
+    height: 0.9rem;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #c9c9c9;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.plan-radio span {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: #8050ff;
+}
+
+/* ========================================
+   PRICES
+======================================== */
+
+.plan-prices {
+    position: relative;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.plan-prices strong {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.old-price {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: line-through;
+    white-space: nowrap;
+}
+
+/* ========================================
+   CARD BOTTOM
+======================================== */
+
+.plan-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.plan-billing {
+    font-size: 0.62rem;
+    color: #777;
+}
+
+.plan-saving {
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+
+    background: #d9d9d9;
+    color: #555;
+    font-size: 0.55rem;
+    white-space: nowrap;
+}
+
+/* ========================================
+   SELECTED PLAN
+======================================== */
+
+.pricing-card.selected-plan {
+    background: #16d99b;
+    border: 1.5px solid #111;
+}
+
+.pricing-card.selected-plan .plan-saving {
+    background: #fff;
+}
+
+/* ========================================
+   BADGE
+======================================== */
+
+.plan-badge {
+    position: absolute;
+    top: -0.55rem;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 0.15rem 0.5rem;
+
+    background: #ffed00;
+    border: 1px solid #111;
+    border-radius: 0.25rem;
+
+    font-size: 0.55rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ========================================
+   START BUTTON
+======================================== */
+
+.start-rentslam-btn {
+    width: 100%;
+    min-height: 2.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    background: #8050ff;
+    border: 1px solid #111;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #111;
+
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.start-rentslam-btn img {
+    width: 0.6rem;
+    height: 0.6rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   TABLET - 651px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 651px) {
+
+    .pricing-container {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .pricing-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .pricing-feature p {
+        font-size: 0.78rem;
+    }
+
+    .pricing-options {
+        padding: 0.5rem;
+    }
+
+    .pricing-card {
+        min-height: 7rem;
+        padding: 0.8rem;
+    }
+
+    .pricing-options .plan-duration {
+        font-size: 0.68rem;
+    }
+
+    .pricing-options .plan-prices strong {
+        font-size: 1.2rem;
+    }
+
+    .pricing-options .old-price {
+        font-size: 0.72rem;
+    }
+
+    .pricing-options .plan-billing {
+        font-size: 0.58rem;
+    }
+
+    .pricing-options .plan-saving {
+        font-size: 0.52rem;
+    }
+
+    .pricing-options .plan-badge {
+        font-size: 0.5rem;
+    }
+
+    .pricing-options .start-rentslam-btn {
+        font-size: 0.75rem;
+    }
+}
+
+/* ========================================
+   SMALL TABLET - 451px to 650px
+======================================== */
+
+@media (max-width: 650px) and (min-width: 451px) {
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .pricing-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .pricing-feature p {
+        font-size: 0.85rem;
+    }
+
+    .pricing-options {
+        max-width: 30rem;
+    }
+}
+
+/* ========================================
+   MOBILE - 450px and below
+======================================== */
+
+@media (max-width: 450px) {
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .pricing-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .pricing-description {
+        font-size: 0.78rem;
+    }
+
+    .pricing-feature p {
+        font-size: 0.78rem;
+    }
+
+    .pricing-options {
+        max-width: 100%;
+        padding: 0.5rem 0;
+        gap: 0.85rem;
+    }
+
+    .pricing-card {
+        min-height: 7rem;
+        padding: 0.8rem;
+    }
+
+    .pricing-options .plan-duration {
+        font-size: 0.65rem;
+    }
+
+    .pricing-options .plan-prices {
+        gap: 0.6rem;
+    }
+
+    .pricing-options .plan-prices strong {
+        font-size: 1.15rem;
+    }
+
+    .pricing-options .old-price {
+        font-size: 0.68rem;
+    }
+
+    .pricing-options .plan-billing {
+        font-size: 0.55rem;
+    }
+
+    .pricing-options .plan-saving {
+        font-size: 0.5rem;
+    }
+
+    .pricing-options .plan-badge {
+        font-size: 0.48rem;
+    }
+
+    .pricing-options .start-rentslam-btn {
+        min-height: 2.3rem;
+        font-size: 0.72rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 350px and below
+======================================== */
+
+@media (max-width: 350px) {
+
+    .pricing-content h2 {
+        font-size: 1.55rem;
+    }
+
+    .pricing-feature {
+        gap: 0.5rem;
+    }
+
+    .feature-icon {
+        width: 1.7rem;
+        height: 1.7rem;
+    }
+
+    .feature-icon img {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    .pricing-feature p {
+        font-size: 0.7rem;
+    }
+
+    .pricing-card {
+        min-height: 6.5rem;
+        padding: 0.7rem;
+    }
+
+    .pricing-options .plan-prices strong {
+        font-size: 1rem;
+    }
+
+    .pricing-options .old-price {
+        font-size: 0.62rem;
+    }
+}

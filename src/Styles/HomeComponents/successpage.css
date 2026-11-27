@@ -1,0 +1,273 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.success-section {
+    width: 100%;
+    box-sizing: border-box;
+    background: #f8f8f8;
+    overflow: hidden;
+}
+
+/* INNER CONTAINER */
+
+.success-section .success-container {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+}
+
+/* TITLE */
+
+.success-section .success-title {
+    text-align: center;
+    font-family: "Fredoka One", sans-serif;
+    font-size: 1.8rem;
+    line-height: 1.35;
+    color: #080808;
+    margin-bottom: 1.5rem;
+}
+
+.success-section .success-title span {
+    color: #8050ff;
+}
+
+/* ========================================
+   HORIZONTAL SLIDER
+======================================== */
+
+.success-section .success-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.success-section .success-track {
+    display: flex;
+    width: max-content;
+    animation: successSlide 25s linear infinite;
+    will-change: transform;
+}
+
+.success-section .success-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+    padding-right: 8px;
+}
+
+.success-section .success-card {
+    flex: 0 0 144px;
+    width: 144px;
+}
+
+.success-section .success-image {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    border-radius: 9px;
+}
+
+.success-section .success-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.success-section .success-card h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 800;
+    margin-top: 6px;
+    margin-bottom: 4px;
+}
+
+.success-section .success-card p {
+    font-family: "Inter", sans-serif;
+    font-size: 0.58rem;
+    line-height: 1.45;
+    color: #333;
+}
+
+.success-section .success-card p strong {
+    font-weight: 700;
+}
+
+/* ========================================
+   CONTINUOUS MOVEMENT
+======================================== */
+
+@keyframes successSlide {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* PAUSE ON HOVER */
+
+.success-section .success-slider:hover .success-track {
+    animation-play-state: paused;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.success-section .success-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.success-section .review-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 0.6rem;
+}
+
+.success-section .review-rating small {
+    font-size: 0.5rem;
+    color: #777;
+}
+
+.success-section .testimonials-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    background: #8050ff;
+    color: white;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #24112d;
+    padding: 0.5rem 1rem;
+
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+.success-section .testimonials-button img{
+    height: 0.7rem;
+    width: 0.7rem;
+}
+/* REMOVE GLOBAL CONTAINER SPACING */
+
+.success-section > .container {
+    padding-inline: 0;
+}
+
+/* ========================================
+   TABLET - 651px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 651px) {
+
+    .success-section .success-title {
+        font-size: 1.5rem;
+    }
+
+    .success-section .success-card h3 {
+        font-size: 0.75rem;
+    }
+
+    .success-section .success-card p {
+        font-size: 0.58rem;
+    }
+
+    .success-section .review-rating {
+        font-size: 0.58rem;
+    }
+
+    .success-section .testimonials-button {
+        font-size: 0.62rem;
+    }
+}
+
+/* ========================================
+   MOBILE - 451px to 650px
+======================================== */
+
+@media (max-width: 650px) {
+
+    .success-section .success-title {
+        font-size: 1.35rem;
+        line-height: 1.3;
+    }
+
+    .success-section .success-title br {
+        display: none;
+    }
+
+    .success-section .success-card {
+        flex-basis: 144px;
+    }
+
+    .success-section .success-image {
+        height: 150px;
+    }
+
+    .success-section .success-card h3 {
+        font-size: 0.72rem;
+    }
+
+    .success-section .success-card p {
+        font-size: 0.58rem;
+    }
+
+    .success-section .success-footer {
+        gap: 12px;
+    }
+
+    .success-section .review-rating {
+        font-size: 0.58rem;
+    }
+
+    .success-section .testimonials-button {
+        font-size: 0.62rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 350px and below
+======================================== */
+
+@media (max-width: 350px) {
+
+    .success-section .success-title {
+        font-size: 1.15rem;
+    }
+
+    .success-section .success-card h3 {
+        font-size: 0.68rem;
+    }
+
+    .success-section .success-card p {
+        font-size: 0.55rem;
+    }
+
+    .success-section .success-footer {
+        gap: 8px;
+    }
+
+    .success-section .review-rating {
+        font-size: 0.55rem;
+    }
+
+    .success-section .review-rating small {
+        font-size: 0.45rem;
+    }
+
+    .success-section .testimonials-button {
+        font-size: 0.58rem;
+        padding: 6px 12px;
+    }
+}
