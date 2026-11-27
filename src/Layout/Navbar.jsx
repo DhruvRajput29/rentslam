@@ -7,7 +7,7 @@ import logo from "../svgs/logo.svg";
 import arrow from "../svgs/Vector.svg";
 
 const countries = [
-    { name: "Netherlands", flag: "🇳🇱", code: "+31" },
+    // { name: "Netherlands", flag: "🇳🇱", code: "+31" },
     { name: "India", flag: "🇮🇳", code: "+91" },
     { name: "United States", flag: "🇺🇸", code: "+1" },
     { name: "United Kingdom", flag: "🇬🇧", code: "+44" },
