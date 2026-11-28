@@ -157,11 +157,15 @@
 }
 
 /* ========================================
-   TABLET - 650px to 770px
+   TABLET - 651px to 770px
 ======================================== */
 
-@media (max-width: 770px) and (min-width: 650px) {
+@media (max-width: 770px) and (min-width: 651px) {
 
+    .footer-container {
+        width: 100%;
+        padding-block: 2rem;
+    }
 
     .footer-top {
         grid-template-columns: 0.8fr 1.5fr;
@@ -169,8 +173,25 @@
         margin-bottom: 3rem;
     }
 
+    .footer-brand img {
+        max-width: 100%;
+    }
+
+    .footer-navigation {
+        min-width: 0;
+    }
+
+    .footer-link-columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
     .footer-social {
         grid-column: 2;
+    }
+
+    .footer-social a {
+        font-size: 0.8rem;
     }
 
     .footer-navigation h3,
@@ -178,17 +199,20 @@
         font-size: 1.3rem;
     }
 
-    .footer-bottom {
-        align-items: flex-start;
-    }
-    .footer-link-columns a{
+    .footer-link-columns a,
+    .footer-legal a {
         font-size: 0.8rem;
     }
-    .footer-container{
-        padding-block: 2rem;
+
+    .footer-bottom {
+        align-items: flex-start;
+        gap: 0.8rem;
+    }
+
+    .footer-legal {
+        gap: 0.8rem;
     }
 }
-
 /* ========================================
    MOBILE - 441px to 649px
 ======================================== */
@@ -247,7 +271,9 @@
 ======================================== */
 
 @media (max-width: 440px) {
-
+     .footer-legal a{
+        font-size: 0.75rem;
+    }
     .footer-top {
         grid-template-columns: 1fr;
         gap: 1.2rem;
@@ -256,7 +282,9 @@
     .footer-container{
         padding-block: 2rem;
     }
-
+    .footer-social a{
+        font-size: 0.75rem;
+    }
     /* LOGO */
 
     .footer-brand img {

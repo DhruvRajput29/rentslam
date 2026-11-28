@@ -1,0 +1,431 @@
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.maincontainer {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7.5rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   LEFT IMAGE
+======================================== */
+
+.outersection .left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.outersection .left img {
+    display: block;
+    width: 100%;
+    max-width: 42rem;
+    height: 40rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   RIGHT CONTENT
+======================================== */
+
+.outersection .right {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.outersection .right h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+/* ========================================
+   SECTION BACKGROUND
+======================================== */
+
+.outersection > .container {
+    background-color: #fff;
+}
+
+/* ========================================
+   FIRST CONTENT
+======================================== */
+
+.firstcontent h1 {
+    margin-bottom: 1.5rem;
+}
+
+.firstcontent p {
+    width: 100%;
+    max-width: 31rem;
+
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* ========================================
+   SECOND CONTENT
+======================================== */
+
+.secondcontent {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* CONTENT ITEM */
+
+.outersection .item {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.outersection .content h3 {
+    margin: 0 0 0.5rem;
+    font-size: 2.5rem;
+}
+
+.outersection .content p {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* ICON */
+
+.outersection .icon img {
+    display: block;
+    height: 3.7rem;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   BUTTON CONTAINER
+======================================== */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+}
+
+/* ========================================
+   COMMON BUTTON STYLING
+======================================== */
+
+.buttons button {
+    padding: 0.55rem 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    border: 2px solid #111;
+    border-radius: 50px;
+
+    box-shadow: 0 5px 0 #111;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ========================================
+   SIGN UP BUTTON
+======================================== */
+
+.signup {
+    background: #7947f5;
+    color: #fff;
+}
+
+.signup img {
+    filter: brightness(0) invert(1);
+}
+
+/* ========================================
+   PRICING BUTTON
+======================================== */
+
+.pricing {
+    background: #fff;
+    color: #111;
+}
+
+.pricing img {
+    filter: brightness(0);
+}
+
+/* ========================================
+   BUTTON ICON
+======================================== */
+
+.buttons button img {
+    width: 0.7rem;
+    height: 0.8rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   LAPTOP
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .maincontainer {
+        gap: 6rem;
+    }
+
+    .outersection .left img {
+        max-width: 42rem;
+        height: 35rem;
+    }
+
+    .outersection .right {
+        gap: 2rem;
+    }
+
+    .outersection .right h1 {
+        font-size: 2.5rem;
+    }
+
+    .outersection .content h3 {
+        font-size: 2rem;
+    }
+
+    .outersection .content p,
+    .firstcontent p {
+        font-size: 1rem;
+    }
+
+    .outersection .item {
+        gap: 1.5rem;
+    }
+
+    .outersection .icon img {
+        height: 3.2rem;
+    }
+
+    .buttons {
+        gap: 1.2rem;
+    }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 770px) {
+
+    .maincontainer {
+        flex-direction: row;
+        gap: 3rem;
+    }
+
+    .outersection .left {
+        width: 100%;
+    }
+
+    .outersection .left img {
+        width: 100%;
+        max-width: 28rem;
+        height: auto;
+    }
+
+    .outersection .right {
+        width: 100%;
+        gap: 1.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .outersection .right h1 {
+        font-size: 2rem;
+    }
+
+    .firstcontent{
+        width: 100%;
+    }
+    .firstcontent h1 {
+        margin-bottom: 1rem;
+    }
+
+    .firstcontent p {
+        max-width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .outersection .content h3 {
+        font-size: 1.5rem;
+    }
+
+    .outersection .content p {
+        font-size: 0.95rem;
+    }
+
+    .outersection .item {
+        gap: 1.2rem;
+    }
+
+    .outersection .icon img {
+        height: 2.8rem;
+    }
+
+    .buttons {
+        gap: 1rem;
+    }
+
+    .buttons button {
+        font-size: 0.95rem;
+    }
+    .right{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .maincontainer {
+        gap: 2.5rem;
+
+    }
+
+    .outersection .left img {
+        max-width: 100%;
+    }
+
+    .outersection .right {
+        gap: 1.8rem;
+
+    }
+
+    .outersection .right h1 {
+        font-size: 1.9rem;
+    }
+
+    .firstcontent h1 {
+        font-size: 1.7rem;
+    }
+
+    .firstcontent p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .secondcontent {
+        gap: 1.2rem;
+    }
+
+    .outersection .item {
+        gap: 1rem;
+    }
+
+    .outersection .content h3 {
+        font-size: 1.5rem;
+    }
+
+    .outersection .content p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .outersection .icon img {
+        height: 2.5rem;
+    }
+
+    .buttons {
+        gap: 1rem;
+    }
+
+    .buttons button {
+        padding: 0.55rem 0.9rem;
+        gap: 0.7rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 440px) {
+
+    .maincontainer {
+        gap: 2rem;
+    }
+
+    .outersection .right h1 {
+        font-size: 1.7rem;
+    }
+
+    .firstcontent h1 {
+        font-size: 1.5rem;
+    }
+
+    .firstcontent p {
+        font-size: 0.85rem;
+    }
+
+    .outersection .item {
+        gap: 0.8rem;
+    }
+
+    .outersection .content h3 {
+        font-size: 1.3rem;
+    }
+
+    .outersection .content p {
+        font-size: 0.85rem;
+    }
+
+    .outersection .icon img {
+        height: 2.2rem;
+    }
+
+    .buttons {
+        gap: 0.8rem;
+    }
+
+    .buttons button {
+        padding: 0.5rem 0.8rem;
+        gap: 0.6rem;
+        font-size: 0.82rem;
+    }
+
+    .buttons button img {
+        width: 0.6rem;
+        height: 0.7rem;
+    }
+}

@@ -1,0 +1,762 @@
+
+/* ========================================
+   INNER PRICING CONTAINER
+======================================== */
+
+.pricing-section .pricing-first-container {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 3rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.pricing-section .pricing-first-content {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.pricing-section .pricing-first-content h2 {
+    max-width: 34rem;
+    margin: 0 0 1rem;
+
+    font-size: 2.7rem;
+    line-height: 1.15;
+    color: #080808;
+}
+
+.pricing-section .pricing-first-content h2 span {
+    display: block;
+    color: #8050ff;
+}
+
+.pricing-section .pricing-first-content h2 .pricing-first-question {
+    display: inline;
+    color: #080808;
+}
+
+.pricing-section .pricing-first-description {
+    max-width: 29rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #555;
+}
+
+/* ========================================
+   FEATURES
+======================================== */
+
+.pricing-section .pricing-first-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.pricing-section .pricing-first-features a:last-child {
+    margin-bottom: 0;
+}
+
+.pricing-section .pricing-first-feature {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+}
+
+.pricing-section .pricing-first-feature-icon {
+    width: 1.9rem;
+    height: 1.9rem;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pricing-section .pricing-first-feature-icon img {
+    width: 2.1rem;
+    height: 2.1rem;
+    object-fit: contain;
+}
+
+.pricing-section .pricing-first-feature p {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #222;
+}
+
+/* ========================================
+   PRICING LINK
+======================================== */
+
+.pricing-section .pricing-first-link {
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 0.55rem 0.9rem;
+
+    background: #8050ff;
+    border: 1px solid #111;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #24112d;
+
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pricing-section .pricing-first-link img {
+    width: 0.6rem;
+    height: 0.6rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   RIGHT PRICING OPTIONS
+======================================== */
+
+.pricing-section .pricing-first-options {
+    width: 100%;
+    max-width: 26rem;
+    padding: 1rem;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   PRICING CARD
+======================================== */
+
+.pricing-section .pricing-first-card {
+    position: relative;
+
+    width: 100%;
+    min-height: 7.5rem;
+    padding: 0.9rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background: #f4f4f4;
+    border: 1px solid #d4d4d4;
+    border-radius: 0.75rem;
+
+    color: #080808;
+    font-family: "Inter", sans-serif;
+    text-align: left;
+    cursor: pointer;
+
+    box-sizing: border-box;
+    transition: background 0.25s ease, border 0.25s ease;
+}
+
+/* ========================================
+   PLAN TOP
+======================================== */
+
+.pricing-section .pricing-first-plan-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pricing-section .pricing-first-plan-duration {
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.pricing-section .pricing-first-plan-radio {
+    width: 0.9rem;
+    height: 0.9rem;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #c9c9c9;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.pricing-section .pricing-first-plan-radio span {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: #8050ff;
+}
+
+/* ========================================
+   PRICES
+======================================== */
+
+.pricing-section .pricing-first-plan-prices {
+    position: relative;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.8rem;
+    min-width: 0;
+}
+
+.pricing-section .pricing-first-plan-prices strong {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.pricing-section .pricing-first-old-price {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: line-through;
+    white-space: nowrap;
+}
+
+/* ========================================
+   CARD BOTTOM
+======================================== */
+
+.pricing-section .pricing-first-plan-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+}
+
+.pricing-section .pricing-first-plan-billing {
+    font-size: 0.62rem;
+    color: #777;
+}
+
+.pricing-section .pricing-first-plan-saving {
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+
+    background: #d9d9d9;
+    color: #555;
+    font-size: 0.55rem;
+    white-space: nowrap;
+}
+
+/* ========================================
+   SELECTED PLAN
+======================================== */
+
+.pricing-section .pricing-first-card.selected-first-plan {
+    background: #16d99b;
+    border: 1.5px solid #111;
+}
+
+.pricing-section .pricing-first-card.selected-first-plan
+.pricing-first-plan-saving {
+    background: #fff;
+}
+
+/* ========================================
+   BADGE
+======================================== */
+
+.pricing-section .pricing-first-plan-badge {
+    position: absolute;
+    top: -0.55rem;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 0.15rem 0.5rem;
+
+    background: #ffed00;
+    border: 1px solid #111;
+    border-radius: 0.25rem;
+
+    font-size: 0.55rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ========================================
+   START BUTTON
+======================================== */
+
+.pricing-section .pricing-first-start-btn {
+    width: 100%;
+    min-height: 2.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    background: #8050ff;
+    border: 1px solid #111;
+    border-radius: 2rem;
+    box-shadow: 0 2px 0 #111;
+
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pricing-section .pricing-first-start-btn img {
+    width: 0.6rem;
+    height: 0.6rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   PRICING FIRST REVIEWS
+======================================== */
+
+.pricing-section .pricing-first-trustpilot {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.2rem;
+
+    font-size: 0.7rem;
+    box-sizing: border-box;
+}
+
+.pricing-section .pricing-first-trustpilot-review,
+.pricing-section .pricing-first-google-review {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.45rem;
+
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.pricing-section .pricing-first-trustpilot-review > span,
+.pricing-section .pricing-first-google-review > span {
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.pricing-section .pricing-first-trustpilot-review > span {
+    color: grey;
+}
+
+.pricing-section .pricing-first-trustpilot .pricing-first-trustpilot-title {
+    font-size: 1rem;
+}
+
+.pricing-section .pricing-first-google-review > span {
+    color: grey;
+}
+
+.pricing-section .pricing-first-trustpilot-review img,
+.pricing-section .pricing-first-google-review img {
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.pricing-section .pricing-first-trustpilot-review img:last-child,
+.pricing-section .pricing-first-google-review img:last-child {
+    margin-left: 0.2rem;
+}
+
+/* ========================================
+   LARGE TABLET / SMALL DESKTOP
+   771px to 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .pricing-section .pricing-first-container {
+        gap: 2rem;
+    }
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 2.4rem;
+    }
+
+    .pricing-section .pricing-first-options {
+        max-width: 25rem;
+    }
+}
+
+/* ========================================
+   TABLET
+   651px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 651px) {
+
+    .pricing-section .pricing-first-container {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+
+    .pricing-section .pricing-first-content {
+        gap: 1.2rem;
+    }
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 1.75rem;
+    }
+    .pricing-section .pricing-first-trustpilot .pricing-first-trustpilot-title{
+        font-size: 0.75rem;
+    }
+    .pricing-section .pricing-first-google-review > span{
+        font-size: 0.65rem;        
+    }
+    .pricing-section .pricing-first-trustpilot{
+    gap: 1rem;
+    }
+    .pricing-section .pricing-first-description {
+        font-size: 0.85rem;
+    }
+
+    .pricing-section .pricing-first-feature p {
+        font-size: 0.78rem;
+    }
+
+    .pricing-section .pricing-first-options {
+        padding: 0.5rem;
+        gap: 1rem;
+    }
+
+    .pricing-section .pricing-first-card {
+        min-height: 7rem;
+        padding: 0.8rem;
+    }
+
+    .pricing-section .pricing-first-plan-duration {
+        font-size: 0.68rem;
+    }
+
+    .pricing-section .pricing-first-plan-prices strong {
+        font-size: 1.2rem;
+    }
+
+    .pricing-section .pricing-first-old-price {
+        font-size: 0.72rem;
+    }
+
+    .pricing-section .pricing-first-plan-billing {
+        font-size: 0.58rem;
+    }
+
+    .pricing-section .pricing-first-plan-saving {
+        font-size: 0.52rem;
+    }
+
+    .pricing-section .pricing-first-plan-badge {
+        font-size: 0.5rem;
+    }
+
+    .pricing-section .pricing-first-start-btn {
+        font-size: 0.75rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot {
+        gap: 0.7rem;
+        font-size: 0.65rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review,
+    .pricing-section .pricing-first-google-review {
+        gap: 0.35rem;
+        padding: 0.3rem;
+    }
+}
+
+/* ========================================
+   SMALL TABLET
+   451px to 650px
+======================================== */
+
+@media (max-width: 650px) and (min-width: 451px) {
+
+    .pricing-section .pricing-first-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .pricing-section .pricing-first-content {
+        align-items: flex-start;
+    }
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .pricing-section .pricing-first-description {
+        font-size: 0.9rem;
+    }
+
+    .pricing-section .pricing-first-feature p {
+        font-size: 0.85rem;
+    }
+
+    .pricing-section .pricing-first-options {
+        width: 100%;
+        max-width: 30rem;
+        padding: 0.5rem;
+    }
+
+    .pricing-section .pricing-first-card {
+        min-height: 7.2rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot {
+        gap: 0.7rem;
+    }
+}
+
+/* ========================================
+   MOBILE
+   376px to 450px
+======================================== */
+
+@media (max-width: 450px) {
+
+    .pricing-section .pricing-first-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .pricing-section .pricing-first-content {
+        gap: 1.2rem;
+    }
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .pricing-section .pricing-first-description {
+        font-size: 0.78rem;
+    }
+
+    .pricing-section .pricing-first-feature p {
+        font-size: 0.78rem;
+    }
+
+    .pricing-section .pricing-first-options {
+        width: 100%;
+        max-width: 100%;
+        padding: 0.5rem 0;
+        gap: 0.85rem;
+    }
+
+    .pricing-section .pricing-first-card {
+        min-height: 7rem;
+        padding: 0.8rem;
+    }
+
+    .pricing-section .pricing-first-plan-duration {
+        font-size: 0.65rem;
+    }
+
+    .pricing-section .pricing-first-plan-prices {
+        gap: 0.6rem;
+    }
+
+    .pricing-section .pricing-first-plan-prices strong {
+        font-size: 1.15rem;
+    }
+
+    .pricing-section .pricing-first-old-price {
+        font-size: 0.68rem;
+    }
+
+    .pricing-section .pricing-first-plan-billing {
+        font-size: 0.55rem;
+    }
+
+    .pricing-section .pricing-first-plan-saving {
+        font-size: 0.5rem;
+    }
+
+    .pricing-section .pricing-first-plan-badge {
+        font-size: 0.48rem;
+    }
+
+    .pricing-section .pricing-first-start-btn {
+        min-height: 2.3rem;
+        font-size: 0.72rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot {
+        gap: 0.65rem;
+        font-size: 0.62rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review,
+    .pricing-section .pricing-first-google-review {
+        gap: 0.3rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review img,
+    .pricing-section .pricing-first-google-review img {
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+   341px to 375px
+======================================== */
+
+@media (max-width: 375px) {
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 1.65rem;
+    }
+
+    .pricing-section .pricing-first-description {
+        font-size: 0.75rem;
+    }
+
+    .pricing-section .pricing-first-feature {
+        gap: 0.5rem;
+    }
+
+    .pricing-section .pricing-first-feature p {
+        font-size: 0.72rem;
+    }
+
+    .pricing-section .pricing-first-feature-icon {
+        width: 1.7rem;
+        height: 1.7rem;
+    }
+
+    .pricing-section .pricing-first-feature-icon img {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    .pricing-section .pricing-first-card {
+        min-height: 6.5rem;
+        padding: 0.7rem;
+    }
+
+    .pricing-section .pricing-first-plan-prices strong {
+        font-size: 1rem;
+    }
+
+    .pricing-section .pricing-first-old-price {
+        font-size: 0.62rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot {
+        gap: 0.5rem;
+        font-size: 0.57rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review,
+    .pricing-section .pricing-first-google-review {
+        gap: 0.25rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review img,
+    .pricing-section .pricing-first-google-review img {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+}
+
+/* ========================================
+   EXTRA SMALL MOBILE
+   340px and below
+======================================== */
+
+@media (max-width: 340px) {
+
+    .pricing-section .pricing-first-content h2 {
+        font-size: 1.55rem;
+    }
+
+    .pricing-section .pricing-first-description {
+        font-size: 0.7rem;
+    }
+
+    .pricing-section .pricing-first-feature p {
+        font-size: 0.7rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot {
+        gap: 0.5rem;
+        font-size: 0.52rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review,
+    .pricing-section .pricing-first-google-review {
+        gap: 0.2rem;
+    }
+
+    .pricing-section .pricing-first-trustpilot-review img,
+    .pricing-section .pricing-first-google-review img {
+        width: 0.7rem;
+        height: 0.7rem;
+    }
+
+    .pricing-section .pricing-first-card {
+        padding: 0.65rem;
+    }
+
+    .pricing-section .pricing-first-plan-prices strong {
+        font-size: 0.95rem;
+    }
+
+    .pricing-section .pricing-first-old-price {
+        font-size: 0.58rem;
+    }
+
+    .pricing-section .pricing-first-plan-billing {
+        font-size: 0.5rem;
+    }
+
+    .pricing-section .pricing-first-plan-saving {
+        font-size: 0.46rem;
+    }
+}
+.pricing-section .container{
+    margin-top: 2rem;
+}
