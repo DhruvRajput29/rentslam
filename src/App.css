@@ -84,6 +84,24 @@ h6 {
 }
 }
 
+button {
+    background: #8050ff;
+    color: #fff;
+    border: 1px solid #8050ff;
+    border-radius: 0.5rem;
+    padding: 0.8rem 1.5rem;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #6938e8;
+    border-color: #6938e8;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(128, 80, 255, 0.25);
+}
+
 /* TABLET */
 
 @media (max-width: 770px) {

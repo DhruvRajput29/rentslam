@@ -320,6 +320,7 @@
     .maincontainer {
         gap: 2.5rem;
 
+
     }
 
     .outersection .left img {
@@ -384,10 +385,17 @@
 
     .maincontainer {
         gap: 2rem;
+        display: flex;
+        flex-direction: column;
     }
 
     .outersection .right h1 {
         font-size: 1.7rem;
+    }
+    .outersection .right{
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
     }
 
     .firstcontent h1 {

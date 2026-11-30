@@ -100,7 +100,7 @@ const Pricingfirst = () => {
         <img src={star} alt="Trustpilot" />
         <span className="pricing-first-trustpilot-title">Trustpilot</span>
         <span>4.8</span>
-        <Starrating rating={4.1} />
+        <Starrating rating={4.8} />
         <img src={arroww} alt="" />
     </div>
 

@@ -164,7 +164,7 @@
     box-shadow: 0 2px 0 #111;
 
     font-family: "Inter", sans-serif;
-    font-size: 1.1rem;
+    font-size: 1rem;
     font-weight: 700;
 }
 
@@ -174,7 +174,7 @@
     flex: 1;
 
     font-family: "Inter", sans-serif;
-    font-size: 1.1rem;
+    font-size: 1.4rem;
     font-weight: 700;
 
     color: #111;
@@ -204,7 +204,7 @@
 
 .faq-answer p {
     font-family: "Inter", sans-serif;
-    font-size: 1rem;
+    font-size: 1.1rem;
     line-height: 1.55;
 
     color: #145b42;
@@ -249,7 +249,7 @@
     }
 
     .faq-title {
-        font-size: 0.8rem;
+        font-size: 1rem;
     }
 
     .faq-answer {
@@ -257,7 +257,7 @@
     }
 
     .faq-answer p {
-        font-size: 0.78rem;
+        font-size: 0.9rem;
     }
 }
 
@@ -294,7 +294,7 @@
     }
 
     .faq-title {
-        font-size: 0.82rem;
+        font-size: 1rem;
     }
 
     .faq-answer {
@@ -318,10 +318,10 @@
     }
 
     .faq-title {
-        font-size: 0.75rem;
+        font-size: 1rem;
     }
 
     .faq-answer p {
-        font-size: 0.75rem;
+        font-size: 0.8rem;
     }
 }
