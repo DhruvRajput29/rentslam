@@ -1,0 +1,297 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.realestateagentssection {
+    width: 100%;
+    background-color: #f8f8f8;
+    box-sizing: border-box;
+    display: flow-root;
+}
+
+/* ========================================
+   INNER MAIN
+======================================== */
+
+.realestateagentsmain {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4.6rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+.realestateagentsmain > h1 {
+    max-width: 35rem;
+    margin: 0;
+
+    text-align: center;
+    font-size: 3rem;
+    color: #080808;
+}
+
+.realestateagentsmain > h1 span {
+    color: #8050ff;
+}
+
+/* ========================================
+   AGENTS GRID
+======================================== */
+
+.agents {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   AGENT CARD
+======================================== */
+
+.agent-card {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fff;
+    border: 1px solid #555;
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 0 #080808;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   AGENT IMAGE
+======================================== */
+
+.agent-card img {
+    width: 100%;
+    height: 15rem;
+
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* ========================================
+   AGENT DETAILS
+======================================== */
+
+.agent-card .details {
+    padding: 1rem 1.2rem;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.agent-card .details h2 {
+    font-size: 1.5rem;
+    color: #080808;
+}
+
+.agent-card .details span {
+    font-size: 1rem;
+    margin-top: 0.2rem;
+    color: #888;
+}
+
+.agent-card .details p {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+
+    color: #333;
+    margin: 0.8rem 0 0;
+
+    overflow-wrap: break-word;
+}
+
+/* ========================================
+   SMALL DESKTOP - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .realestateagentsmain {
+        gap: 3rem;
+    }
+
+    .realestateagentsmain > h1 {
+        font-size: 2.5rem;
+    }
+
+    .agents {
+        gap: 0.7rem;
+    }
+
+    .agent-card img {
+        height: 12rem;
+    }
+
+    .agent-card .details {
+        padding: 0.8rem;
+    }
+
+    .agent-card .details h2 {
+        font-size: 1.2rem;
+    }
+
+    .agent-card .details span {
+        font-size: 0.85rem;
+    }
+
+    .agent-card .details p {
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+   TABLET - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .realestateagentsmain {
+        gap: 2.2rem;
+    }
+
+    .realestateagentsmain > h1 {
+        font-size: 2rem;
+        max-width: 30rem;
+    }
+
+    .agents {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .agent-card img {
+        height: 8rem;
+    }
+
+    .agent-card .details {
+        padding: 0.6rem;
+    }
+
+    .agent-card .details h2 {
+        font-size: 0.9rem;
+    }
+
+    .agent-card .details span {
+        font-size: 0.65rem;
+    }
+
+    .agent-card .details p {
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+}
+
+/* ========================================
+   MOBILE - 550px
+======================================== */
+
+@media (max-width: 550px) {
+
+    .realestateagentsmain {
+        gap: 1.8rem;
+    }
+
+    .realestateagentsmain > h1 {
+        font-size: 1.8rem;
+        max-width: 19rem;
+    }
+
+    .agents {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .agent-card {
+        width: 100%;
+        max-width: 22rem;
+        margin-inline: auto;
+    }
+
+    .agent-card img {
+        height: 10rem;
+    }
+
+    .agent-card .details {
+        padding: 0.8rem;
+    }
+
+    .agent-card .details h2 {
+        font-size: 1rem;
+    }
+
+    .agent-card .details span {
+        font-size: 0.75rem;
+    }
+
+    .agent-card .details p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .realestateagentsmain {
+        gap: 1.5rem;
+    }
+
+    .realestateagentsmain > h1 {
+        font-size: 1.5rem;
+    }
+
+    .agents {
+        gap: 1rem;
+    }
+
+    .agent-card img {
+        height: 9rem;
+    }
+
+    .agent-card .details {
+        padding: 0.7rem;
+    }
+
+    .agent-card .details h2 {
+        font-size: 0.9rem;
+    }
+
+    .agent-card .details span {
+        font-size: 0.7rem;
+    }
+
+    .agent-card .details p {
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+}

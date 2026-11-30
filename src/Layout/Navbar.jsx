@@ -26,7 +26,7 @@ const Navbar = () => {
         { name: "Home", link: "/" },
         { name: "How it works", link: "/how-it-works" },
         { name: "Pricing", link: "/pricing" },
-        { name: "Real estate agents", link: "/agents" }
+        { name: "Real estate agents", link: "/real-estate-agents" }
     ];
 
     const closeMenu = () => setMenuOpen(false);

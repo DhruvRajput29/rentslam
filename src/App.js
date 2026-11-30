@@ -7,6 +7,9 @@ import HomePage from './Pages/Homepage';
 import HowitworksPage from './Pages/HowitworksPage';
 import Scrolltotop from './Components/Scrolltotop';
 import PricingPage from './Pages/PricingPage';
+import AboutPage from './Pages/AboutPage';
+import RealestateagentsPage from './Pages/RealestateagentsPage';
+import RealestateagentPage from './Pages/RealestateagentPage';
 
 function App() {
     return (
@@ -17,8 +20,11 @@ function App() {
             <Routes>
                 <Route path='/' element={<HomePage/>} />
                 <Route path='/how-it-works' element={<HowitworksPage/>} />
-                <Route path='/how-it-works' element={<HowitworksPage/>} />
                 <Route path='/pricing' element={<PricingPage/>} />
+                <Route path='/real-estate-agents' element={<RealestateagentsPage/>} />
+                <Route path='/about-us' element={<AboutPage/>} />
+                <Route path='/real-estate-agent' element={<RealestateagentPage/>} />
+
             </Routes>
             <Footer/>
         </BrowserRouter>

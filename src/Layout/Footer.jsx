@@ -19,7 +19,7 @@ const Footer = () => {
     ];
 
     const services = [
-        { name: "Real estate agents", link: "/agents" },
+        { name: "Real estate agents", link: "/real-estate-agents" },
         { name: "Real estate agent", link: "/real-estate-agent" },
         { name: "Rental agent", link: "/rental-agent" },
         { name: "Letting agent", link: "/letting-agent" },
