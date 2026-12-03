@@ -1,0 +1,418 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.findhome-section {
+    width: 100%;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.findhome-main {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   SECTION HEADER
+======================================== */
+
+.findhome-header {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    gap: 0.8rem;
+}
+
+.findhome-header h1 {
+    margin: 0;
+
+    font-family: "Fredoka", sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.15;
+
+    color: #080808;
+}
+
+.findhome-header p {
+    max-width: 38rem;
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+
+    color: #444;
+}
+
+/* ========================================
+   COMPARISON CARDS
+======================================== */
+
+.findhome-cards {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+    gap: 2rem;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   INDIVIDUAL CARD
+======================================== */
+
+.findhome-card {
+    width: 100%;
+    min-width: 0;
+    padding: 2.5rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1.5rem;
+
+    background: #f8f8f8;
+
+    border: 1.5px solid #222;
+    border-radius: 1.2rem;
+
+    box-shadow: 0 0.45rem 0 #111;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   CARD HEADING
+======================================== */
+
+.findhome-card h2 {
+    width: 100%;
+    margin: 0;
+
+    font-family: "Fredoka", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+
+    color: #080808;
+}
+
+/* ========================================
+   FEATURE LIST
+======================================== */
+
+.findhome-feature-list {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+
+    flex: 1;
+}
+
+/* ========================================
+   SINGLE FEATURE
+======================================== */
+
+.findhome-feature {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.findhome-feature img {
+    width: 2.5rem;
+    height: 2.5rem;
+
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.findhome-feature p {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.4;
+
+    color: #111;
+}
+
+.findhome-feature p strong {
+    font-weight: 700;
+}
+
+/* ========================================
+   CARD BUTTON
+======================================== */
+
+.findhome-card .findhome-button {
+    align-self: flex-start;
+
+    width: fit-content;
+    max-width: 100%;
+
+    margin: auto auto 0 0;
+    padding: 0.55rem 1rem;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+
+    background: #8050ff;
+    color: #fff;
+
+    border: none;
+    border-radius: 2rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.findhome-button img {
+    width: 0.6rem;
+    height: 0.7rem;
+
+    flex-shrink: 0;
+    object-fit: contain;
+
+    filter: brightness(0) invert(1);
+}
+
+.findhome-card .findhome-button:hover {
+    background: #6635e8;
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 10px rgba(128, 80, 255, 0.25);
+}
+
+.findhome-card .findhome-button:active {
+    transform: translateY(0);
+}
+
+/* ========================================
+   LAPTOP
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .findhome-main {
+        gap: 2rem;
+    }
+
+    .findhome-cards {
+        gap: 1.5rem;
+    }
+
+    .findhome-card {
+        padding: 1.6rem;
+    }
+
+    .findhome-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .findhome-feature {
+        gap: 0.65rem;
+    }
+
+    .findhome-feature img {
+        width: 2.1rem;
+        height: 2.1rem;
+    }
+
+    .findhome-feature p {
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 770px) {
+
+    .findhome-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .findhome-header p {
+        font-size: 0.95rem;
+    }
+
+    .findhome-cards {
+        gap: 1.2rem;
+    }
+
+    .findhome-card {
+        padding: 1.3rem;
+        gap: 1.2rem;
+    }
+
+    .findhome-card h2 {
+        font-size: 1.4rem;
+    }
+
+    .findhome-feature-list {
+        gap: 0.8rem;
+    }
+
+    .findhome-feature {
+        align-items: flex-start;
+        gap: 0.55rem;
+    }
+
+    .findhome-feature img {
+        width: 1.9rem;
+        height: 1.9rem;
+    }
+
+    .findhome-feature p {
+        font-size: 0.78rem;
+        line-height: 1.45;
+    }
+
+    .findhome-card .findhome-button {
+        font-size: 0.78rem;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 550px) {
+
+    .findhome-main {
+        gap: 1.8rem;
+    }
+
+    .findhome-header {
+        gap: 0.6rem;
+    }
+
+    .findhome-header h1 {
+        font-size: 2.1rem;
+    }
+
+    .findhome-header p {
+        font-size: 0.88rem;
+    }
+
+    .findhome-cards {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .findhome-card {
+        padding: 1.5rem;
+        gap: 1.3rem;
+    }
+
+    .findhome-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .findhome-feature-list {
+        gap: 0.9rem;
+    }
+
+    .findhome-feature {
+        align-items: center;
+        gap: 0.7rem;
+    }
+
+    .findhome-feature img {
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+
+    .findhome-feature p {
+        font-size: 0.85rem;
+    }
+
+    .findhome-card .findhome-button {
+        min-height: 2.4rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+
+    .findhome-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .findhome-header p {
+        font-size: 0.82rem;
+    }
+
+    .findhome-card {
+        padding: 1.2rem;
+        gap: 1.2rem;
+    }
+
+    .findhome-card h2 {
+        font-size: 1.4rem;
+    }
+
+    .findhome-feature {
+        gap: 0.55rem;
+    }
+
+    .findhome-feature img {
+        width: 1.9rem;
+        height: 1.9rem;
+    }
+
+    .findhome-feature p {
+        font-size: 0.78rem;
+    }
+
+    .findhome-card .findhome-button {
+        font-size: 0.75rem;
+    }
+}
