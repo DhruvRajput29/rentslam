@@ -10,6 +10,7 @@ import PricingPage from './Pages/PricingPage';
 import AboutPage from './Pages/AboutPage';
 import RealestateagentsPage from './Pages/RealestateagentsPage';
 import RealestateagentPage from './Pages/RealestateagentPage';
+import RentoutyourplacePage from './Pages/RentoutyourplacePage';
 
 function App() {
     return (
@@ -24,6 +25,7 @@ function App() {
                 <Route path='/real-estate-agents' element={<RealestateagentsPage/>} />
                 <Route path='/about-us' element={<AboutPage/>} />
                 <Route path='/real-estate-agent' element={<RealestateagentPage/>} />
+                <Route path='/rent-out-your-place' element={<RentoutyourplacePage/>} />
 
             </Routes>
             <Footer/>

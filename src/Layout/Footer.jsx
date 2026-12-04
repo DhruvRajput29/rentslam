@@ -13,7 +13,7 @@ const Footer = () => {
         { name: "Pricing", link: "/pricing" },
         { name: "Knowledge base", link: "/knowledgebase" },
         { name: "About us", link: "/about-us" },
-        { name: "Rent out your place", link: "/rent-out" },
+        { name: "Rent out your place", link: "/rent-out-your-place" },
         { name: "City overview", link: "/cities" },
         { name: "Testimonials", link: "/reviews" }
     ];
