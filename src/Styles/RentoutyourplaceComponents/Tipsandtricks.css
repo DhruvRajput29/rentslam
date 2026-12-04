@@ -1,3 +1,8 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
 .Tipsandtricks {
     width: 100%;
     background: #F8F8F8;
@@ -5,26 +10,19 @@
     overflow: hidden;
     box-sizing: border-box;
 }
-.Tipsandtricksmaintop{
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    
-}
-.Tipsandtricksmaintop h1{
-    font-size: 3rem;
-}
 
-.Tipsandtricksmaintop p{
-    max-width:36rem;
-    font-size: 1rem;
-}
+/* ========================================
+   CONTAINER
+======================================== */
 
 .Tipsandtricks > .container {
     background: #F8F8F8;
     box-sizing: border-box;
 }
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
 .Tipsandtricksmain {
     width: 100%;
@@ -37,6 +35,33 @@
     box-sizing: border-box;
 }
 
+/* ========================================
+   TOP CONTENT
+======================================== */
+
+.Tipsandtricksmaintop {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.Tipsandtricksmaintop h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.Tipsandtricksmaintop p {
+    max-width: 36rem;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* ========================================
+   BOTTOM CARDS
+======================================== */
+
 .Tipsandtricksmainbottam {
     width: 100%;
     display: flex;
@@ -46,6 +71,7 @@
 
 .Tipsandtricksmainbottamdata {
     flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -57,10 +83,19 @@
     box-sizing: border-box;
 }
 
+/* ========================================
+   CARD IMAGES
+======================================== */
+
 .images img {
     height: 2.8rem;
     width: 2.8rem;
+    object-fit: contain;
 }
+
+/* ========================================
+   CARD CONTENT
+======================================== */
 
 .Tipsandtricksmainbottamdata .data {
     display: flex;
@@ -72,10 +107,214 @@
 .data {
     font-size: 1rem;
 }
+
 .data span {
     font-size: 1.2rem;
     font-weight: bold;
 }
+
 .data p {
     font-size: 1.1rem;
+    margin: 0;
+}
+
+/* ========================================
+   LAPTOP - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .Tipsandtricksmain {
+        gap: 2.5rem;
+        padding-block: 2.5rem;
+    }
+
+    .Tipsandtricksmaintop {
+        gap: 1.5rem;
+    }
+
+    .Tipsandtricksmaintop h1 {
+        font-size: 2.5rem;
+    }
+
+    .Tipsandtricksmaintop p {
+        font-size: 0.95rem;
+    }
+
+    .Tipsandtricksmainbottam {
+        gap: 1.2rem;
+    }
+
+    .Tipsandtricksmainbottamdata {
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .data span {
+        font-size: 1.1rem;
+    }
+
+    .data p {
+        font-size: 1rem;
+    }
+}
+
+/* ========================================
+   TABLET - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .Tipsandtricksmain {
+        gap: 2rem;
+        padding-block: 2rem;
+    }
+
+    .Tipsandtricksmaintop {
+        gap: 1.2rem;
+    }
+
+    .Tipsandtricksmaintop h1 {
+        font-size: 2rem;
+    }
+
+    .Tipsandtricksmaintop p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .Tipsandtricksmainbottam {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .Tipsandtricksmainbottamdata {
+        padding: 1.5rem;
+        gap: 1.3rem;
+    }
+
+    .images img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .data span {
+        font-size: 1rem;
+    }
+
+    .data p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+}
+
+/* ========================================
+   MOBILE - 550px
+======================================== */
+
+@media (max-width: 550px) {
+
+    .Tipsandtricksmain {
+        gap: 1.8rem;
+        padding-block: 1.5rem;
+    }
+
+    .Tipsandtricksmaintop {
+        gap: 0.8rem;
+    }
+
+    .Tipsandtricksmaintop h1 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+
+    .Tipsandtricksmaintop p {
+        font-size: 0.88rem;
+        line-height: 1.5;
+    }
+
+    .Tipsandtricksmainbottam {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .Tipsandtricksmainbottamdata {
+        padding: 1.2rem 0.9rem;
+        gap: 1rem;
+        border-radius: 0.7rem;
+    }
+
+    .images img {
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+
+    .Tipsandtricksmainbottamdata .data {
+        gap: 0.7rem;
+    }
+
+    .data span {
+        font-size: 0.95rem;
+        line-height: 1.4;
+    }
+
+    .data p {
+        font-size: 0.82rem;
+        line-height: 1.45;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .Tipsandtricksmain {
+        gap: 1.5rem;
+        padding-block: 1.2rem;
+    }
+
+    .Tipsandtricksmaintop {
+        gap: 0.7rem;
+    }
+
+    .Tipsandtricksmaintop h1 {
+        font-size: 1.6rem;
+    }
+
+    .Tipsandtricksmaintop p {
+        font-size: 0.82rem;
+        line-height: 1.45;
+    }
+
+    .Tipsandtricksmainbottam {
+        gap: 0.7rem;
+        display: grid;
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+    .Tipsandtricksmainbottamdata {
+        padding: 1rem 0.6rem;
+        gap: 0.8rem;
+    }
+
+    .images img {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .Tipsandtricksmainbottamdata .data {
+        gap: 0.6rem;
+    }
+
+    .data span {
+        font-size: 0.85rem;
+    }
+
+    .data p {
+        font-size: 0.76rem;
+        line-height: 1.4;
+    }
 }

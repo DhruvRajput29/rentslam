@@ -51,7 +51,7 @@ const Tipsandtricks=()=>{
                                         <p>{item.desciption} </p>
                                         </div>
                                     </div>
-                                ))};
+                                ))}
                         </div>
                         <button className="purple-button">
                             <span>Rent out your place</span>

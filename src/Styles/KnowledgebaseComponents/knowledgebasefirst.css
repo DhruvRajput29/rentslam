@@ -1,0 +1,505 @@
+.knowledgebasesection .container {
+    margin-top: 2rem;
+}
+/* ========================================
+   KNOWLEDGE BASE SECTION
+======================================== */
+
+.knowledgebasesection {
+    width: 100%;
+}
+
+.knowledgebasemain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* ========================================
+   TOP HEADING
+======================================== */
+
+.knowledgebasemaintop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.knowledgebasemaintop h1 {
+
+    font-size: 3.5rem;
+    line-height: 1.1;
+    color: #111;
+}
+
+.knowledgebasemaintop h1 span {
+    color: #8050ff;
+}
+
+.knowledgebasemaintop p {
+    max-width: 40rem;
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* ========================================
+   BOTTOM SECTION
+======================================== */
+
+.knowledgebasemainbottam {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* ========================================
+   FILTERS AND SEARCH
+======================================== */
+
+.knowledgebasemainbottamoptions {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.7rem 1.2rem;
+    border: 1px solid #888;
+    border-radius: 3rem;
+}
+
+/* ========================================
+   CATEGORY FILTER BUTTONS
+======================================== */
+
+.options button {
+    background: transparent;
+    color: #222;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    transform: none;
+
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.options button:hover {
+    background: transparent;
+    color: #8050ff;
+    border: none;
+    box-shadow: none;
+    transform: none;
+}
+
+.options button.active {
+    color: #222;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
+/* ========================================
+   PAGINATION BUTTONS
+======================================== */
+
+.knowledgebasemainbottampagination button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 1.5rem;
+    height: 2rem;
+    padding: 0;
+
+    background: transparent;
+    color: #222;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.knowledgebasemainbottampagination button:hover {
+    background: transparent;
+    color: #8050ff;
+    border: none;
+    box-shadow: none;
+    transform: none;
+}
+
+.knowledgebasemainbottampagination button.current {
+    color: #8050ff;
+    font-weight: 700;
+}
+
+.knowledgebasemainbottampagination button:disabled {
+    color: #bbb;
+    cursor: not-allowed;
+}
+
+.options button.active {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
+.searchbar {
+    width: 26rem;
+    max-width: 45%;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    border: 1px solid #888;
+    border-radius: 3rem;
+    padding: 0 1.2rem;
+}
+
+.searchbar input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    color: #222;
+}
+
+.searchbar input::placeholder {
+    color: #999;
+}
+
+.searchbar img {
+    width: 1.1rem;
+    height: 1.1rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   PRODUCT GRID
+======================================== */
+
+.knowledgebasemainbottamproducts {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.products {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e8e8e8;
+    border-radius: 0.8rem;
+    background-color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.products:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.productimage {
+    display: block;
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+}
+
+.productdetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.productcategory {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem 1rem;
+    border-radius: 2rem;
+    background-color: #f5f5f5;
+    color: #333;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.productdetails h2 {
+
+    font-size: 1.2rem;
+    line-height: 1.3;
+    color: #111;
+}
+
+.productdetails p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #666;
+}
+
+.no-products {
+    grid-column: 1 / -1;
+    padding: 3rem 1rem;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    color: #666;
+}
+
+/* ========================================
+   PAGINATION
+======================================== */
+
+.knowledgebasemainbottampagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.knowledgebasemainbottampagination button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 1.5rem;
+    height: 2rem;
+    padding: 0 0.2rem;
+    border: none;
+    background: transparent;
+    color: #222;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.knowledgebasemainbottampagination button.current {
+    font-weight: 700;
+    color: #8050ff;
+}
+
+.knowledgebasemainbottampagination button:disabled {
+    color: #bbb;
+    cursor: not-allowed;
+}
+
+.knowledgebasemainbottampagination span {
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    color: #222;
+}
+
+/* ========================================
+   LAPTOP - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+    .knowledgebasemain {
+        gap: 2.5rem;
+    }
+
+    .knowledgebasemaintop h1 {
+        font-size: 3rem;
+    }
+
+    .knowledgebasemainbottamproducts {
+        gap: 1rem;
+    }
+
+    .productimage {
+        height: 9.5rem;
+    }
+
+    .productdetails {
+        padding: 1.2rem;
+    }
+
+    .productdetails h2 {
+        font-size: 1.05rem;
+    }
+
+    .productdetails p {
+        font-size: 0.8rem;
+    }
+}
+
+/* ========================================
+   TABLET - 770px
+======================================== */
+
+@media (max-width: 770px) {
+    .knowledgebasemain {
+        gap: 2rem;
+    }
+
+    .knowledgebasemaintop h1 {
+        font-size: 2.2rem;
+    }
+
+    .knowledgebasemaintop p {
+        max-width: 35rem;
+        font-size: 0.85rem;
+    }
+
+    .knowledgebasemainbottamoptions {
+        gap: 1rem;
+    }
+
+    .options {
+        gap: 0.65rem;
+        padding: 0.65rem 0.9rem;
+    }
+
+    .options button {
+        font-size: 0.72rem;
+    }
+
+    .searchbar {
+        width: 20rem;
+        height: 2.7rem;
+    }
+
+    .knowledgebasemainbottamproducts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .productimage {
+        height: 10rem;
+    }
+}
+
+/* ========================================
+   MOBILE - 550px
+======================================== */
+
+@media (max-width: 550px) {
+    .knowledgebasemain {
+        gap: 1.8rem;
+    }
+
+    .knowledgebasemaintop {
+        gap: 0.8rem;
+    }
+
+    .knowledgebasemaintop h1 {
+        font-size: 2.3rem;
+    }
+
+    .knowledgebasemaintop p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+
+    .knowledgebasemainbottam {
+        gap: 1.5rem;
+    }
+
+    .knowledgebasemainbottamoptions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .options {
+        width: fit-content;
+        max-width: 100%;
+        gap: 0.8rem;
+        padding: 0.65rem 0.9rem;
+    }
+
+    .options button {
+        font-size: 0.75rem;
+    }
+
+    .searchbar {
+        width: 100%;
+        max-width: 100%;
+        height: 2.8rem;
+    }
+
+    .knowledgebasemainbottamproducts {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+
+    .productimage {
+        height: 13rem;
+    }
+
+    .productdetails {
+        gap: 0.6rem;
+        padding: 1rem;
+    }
+
+    .productdetails h2 {
+        font-size: 1.1rem;
+    }
+
+    .productdetails p {
+        font-size: 0.85rem;
+    }
+
+    .knowledgebasemainbottampagination {
+        gap: 0.65rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+    .knowledgebasemaintop h1 {
+        font-size: 2rem;
+    }
+
+    .knowledgebasemaintop p {
+        font-size: 0.75rem;
+    }
+
+    .options {
+        gap: 0.6rem;
+        padding: 0.6rem 0.7rem;
+    }
+
+    .options button {
+        font-size: 0.68rem;
+    }
+
+    .productimage {
+        height: 11rem;
+    }
+
+    .productdetails h2 {
+        font-size: 1rem;
+    }
+
+    .productdetails p {
+        font-size: 0.78rem;
+    }
+}

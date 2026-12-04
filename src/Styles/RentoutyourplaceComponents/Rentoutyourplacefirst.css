@@ -1,4 +1,6 @@
-
+.Rentoutyourplacefirst .container {
+    margin-top: 2rem;
+}
 /* ========================================
    MAIN SECTION
 ======================================== */
@@ -174,11 +176,11 @@
     }
 
     .Rentoutyourplacelefttop h1 {
-        font-size: 2.2rem;
+        font-size: 2rem;
     }
 
     .Rentoutyourplacelefttop p {
-        font-size: 0.85rem;
+        font-size: 0.9rem;
         line-height: 1.6;
     }
 
@@ -190,9 +192,13 @@
     .Rentoutyourplaceleftmiddledata {
         gap: 0.8rem;
     }
+    .Rentoutyourplaceleftmiddledata img{
+        height: 2.5rem;
+        width: 2.5rem;
+    }
 
     .Rentoutyourplaceleftmiddledata p {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
         line-height: 1.4;
     }
 }
@@ -226,9 +232,12 @@
     .Rentoutyourplacelefttop {
         gap: 0.8rem;
     }
-
+    .Rentoutyourplaceleftmiddledata img {
+        height: 2.2rem ;
+        width: 2.2rem;
+    }
     .Rentoutyourplacelefttop h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
         line-height: 1.2;
     }
 
@@ -276,7 +285,7 @@
     }
 
     .Rentoutyourplacelefttop h1 {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
         line-height: 1.2;
     }
 
@@ -295,7 +304,7 @@
     }
 
     .Rentoutyourplaceleftmiddledata p {
-        font-size: 0.76rem;
+        font-size: 0.7rem;
         line-height: 1.35;
     }
 }
