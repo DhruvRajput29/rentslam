@@ -1,0 +1,102 @@
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.Cityseventhmain {
+    display: flex;
+    gap: 5rem;
+}
+
+.Cityseventhmainleft img {
+    display: block;
+    width: 30rem;
+    height: auto;
+    object-fit: contain;
+}
+
+.Cityseventhmainright {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.Cityseventhmainright h1 {
+    font-size: var(--font-component-title);
+}
+
+.Cityseventhmainright p {
+    font-size: var(--font-component-paragraph);
+}
+
+/* ========================================
+   LAPTOP - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+    .Cityseventhmain {
+        gap: 3rem;
+    }
+
+    .Cityseventhmainleft img {
+        width: 26rem;
+    }
+}
+
+/* ========================================
+   TABLET - 770px
+======================================== */
+
+@media (max-width: 770px) {
+    .Cityseventhmain {
+        gap: 2rem;
+    }
+
+    .Cityseventhmainleft img {
+        width: 22rem;
+    }
+
+    .Cityseventhmainright {
+        gap: 1.2rem;
+    }
+}
+
+/* ========================================
+   MOBILE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+    .Cityseventhmain {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .Cityseventhmainleft {
+        width: 100%;
+    }
+
+    .Cityseventhmainleft img {
+        width: 100%;
+        max-width: 30rem;
+        margin-inline: auto;
+    }
+
+    .Cityseventhmainright {
+        width: 100%;
+        gap: 1rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+    .Cityseventhmain {
+        gap: 1.5rem;
+    }
+
+    .Cityseventhmainright {
+        gap: 0.8rem;
+    }
+}

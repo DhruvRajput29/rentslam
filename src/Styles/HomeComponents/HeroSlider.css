@@ -1,0 +1,232 @@
+
+/* ========================================
+   TESTIMONIAL SLIDER
+======================================== */
+
+.testimonial-slider {
+    position: absolute;
+    bottom: -2rem;
+    left: -2rem;
+
+    display: flex;
+    align-items: center;
+
+    width: min(19rem, 90%);
+    min-height: 7rem;
+    padding: 0.6rem;
+
+    background: white;
+    border-radius: 0.8rem;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    z-index: 2;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.testimonial-image {
+    flex-shrink: 0;
+}
+
+.testimonial-image img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    animation: slideInfo 0.7s ease-in-out;
+}
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.testimonial-content {
+    flex: 1;
+    min-width: 0;
+    animation: slideInfo 0.7s ease-in-out;
+}
+
+.testimonial-content h4 {
+    font-size: 0.75rem;
+    font-weight: 900;
+    margin-bottom: 0.3rem;
+}
+
+.testimonial-content p {
+    font-size: 0.65rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* ========================================
+   SLIDER TRACK
+======================================== */
+
+.testimonial-track {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    animation: testimonialSlide 0.7s ease-in-out;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes testimonialSlide {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInfo {
+    from {
+        opacity: 0;
+        transform: translateX(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========================================
+   TABLET - 650px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 650px) {
+
+    .testimonial-slider {
+        width: 16rem;
+        min-height: 6rem;
+        padding: 0.5rem;
+        left: -0.8rem;
+        bottom: -1.5rem;
+    }
+
+    .testimonial-image img {
+        width: 4rem;
+        height: 4rem;
+    }
+
+    .testimonial-track {
+        gap: 0.5rem;
+    }
+
+    .testimonial-content h4 {
+        font-size: 0.68rem;
+    }
+
+    .testimonial-content p {
+        font-size: 0.58rem;
+        line-height: 1.4;
+    }
+}
+
+/* ========================================
+   MOBILE - 376px to 649px
+======================================== */
+
+@media (max-width: 649px) {
+
+    .testimonial-slider {
+        width: min(16rem, 90%);
+        min-height: 5.5rem;
+        padding: 0.5rem;
+        left: 0;
+        bottom: -1rem;
+    }
+
+    .testimonial-image img {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .testimonial-track {
+        gap: 0.5rem;
+    }
+
+    .testimonial-content h4 {
+        font-size: 0.65rem;
+    }
+
+    .testimonial-content p {
+        font-size: 0.56rem;
+        line-height: 1.4;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 350px to 375px
+======================================== */
+
+@media (max-width: 375px) {
+
+    .testimonial-slider {
+        width: min(13rem, 90%);
+        min-height: 4.8rem;
+        padding: 0.4rem;
+        bottom: -0.8rem;
+    }
+
+    .testimonial-image img {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .testimonial-track {
+        gap: 0.4rem;
+    }
+
+    .testimonial-content h4 {
+        font-size: 0.58rem;
+    }
+
+    .testimonial-content p {
+        font-size: 0.5rem;
+        line-height: 1.35;
+    }
+}
+
+/* ========================================
+   EXTRA SMALL MOBILE - 340px and below
+======================================== */
+
+@media (max-width: 340px) {
+
+    .testimonial-slider {
+        width: min(11rem, 90%);
+        min-height: 4.2rem;
+        padding: 0.35rem;
+        bottom: -0.6rem;
+    }
+
+    .testimonial-image img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .testimonial-track {
+        gap: 0.35rem;
+    }
+
+    .testimonial-content h4 {
+        font-size: 0.52rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .testimonial-content p {
+        font-size: 0.45rem;
+        line-height: 1.3;
+    }
+}

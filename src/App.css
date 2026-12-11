@@ -1,0 +1,140 @@
+/* ========================================
+   LOCAL FONTS
+======================================== */
+
+/* INTER */
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* FREDOKA ONE */
+
+@font-face {
+    font-family: "Fredoka One";
+    src: url("./assets/fonts/fredoka-one/static/fredoka-one-latin-400-normal.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ========================================
+   GLOBAL STYLING
+======================================== */
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #fff;
+}
+
+/* TITLE FONT */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Fredoka One", sans-serif;
+    font-weight: 500;
+}
+/* ========================================
+   GLOBAL CONTAINER
+======================================== */
+
+.container {
+    width: 100%;
+    max-width: 77rem;
+    margin-block: 6.5rem;
+    margin-inline: auto;
+
+    /* Automatic responsive padding */
+    padding-inline: clamp(1.7rem, 4vw, 3.5rem);
+
+    box-sizing: border-box;
+}
+
+
+@media (max-width: 1030px) {
+    .container {
+    width: 100%;
+    max-width: 77rem;
+    margin: 6rem auto;
+    padding-inline: clamp(1.2rem, 4vw, 3rem);
+    box-sizing: border-box;
+}
+}
+
+/* button {
+    background: #8050ff;
+    color: #fff;
+    border: 1px solid #8050ff;
+    border-radius: 0.5rem;
+    padding: 0.8rem 1.5rem;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #6938e8;
+    border-color: #6938e8;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(128, 80, 255, 0.25);
+} */
+
+/* TABLET */
+
+@media (max-width: 770px) {
+    .container {
+        margin-block: 4rem;
+        padding-inline: 1.5rem;
+    }
+    h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    
+    font-weight: 500;
+}
+}
+
+/* MOBILE */
+
+@media (max-width: 440px) {
+    .container {
+        margin-block: 3.5rem;
+        padding-inline: 1.2rem;
+    }
+    h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    
+    font-weight: 500;
+}
+}

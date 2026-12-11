@@ -1,0 +1,323 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.where-section {
+    width: 100%;
+    box-sizing: border-box;
+    background: #f8f8f8;
+    overflow: hidden;
+}
+
+/* ========================================
+   INNER CONTAINER
+======================================== */
+
+.where-container {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+
+    position: relative;
+}
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.where-content {
+    position: relative;
+    padding-left: 2rem;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.where-content::before {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 8px;
+    height: 170px;
+
+    background: #8050ff;
+    border-radius: 0 10px 10px 0;
+}
+
+.where-content h2 {
+    font-size: 2.4rem;
+    line-height: 1.3;
+    margin: 0 0 1rem;
+}
+
+.where-content h2 span {
+    color: #8050ff;
+}
+
+.where-content > p {
+    max-width: 30rem;
+    margin: 0 0 1.5rem;
+
+    color: #555;
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.where-content h3 {
+    font-family: "Fredoka One", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin: 0 0 0.5rem;
+}
+
+/* ========================================
+   CITY FORM
+======================================== */
+
+.city-form {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.city-form input {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    outline: none;
+}
+
+
+.city-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   RIGHT IMAGE
+======================================== */
+
+.where-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.where-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ========================================
+   TABLET - 651px to 770px
+======================================== */
+
+@media (max-width: 770px) and (min-width: 651px) {
+
+    .where-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.8rem;
+    }
+
+    .where-content {
+        padding-left: 1.5rem;
+    }
+
+    .where-content::before {
+        width: 6px;
+        height: 150px;
+    }
+
+    .where-content h2 {
+        font-size: 1.9rem;
+    }
+
+    .where-content > p {
+        font-size: 0.8rem;
+    }
+
+    .where-content h3 {
+        font-size: 1rem;
+    }
+
+    .city-form {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.7rem;
+    }
+
+
+    .where-image {
+        height: 260px;
+    }
+}
+
+/* ========================================
+   MOBILE - 451px to 650px
+======================================== */
+
+@media (max-width: 650px) {
+
+    .where-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .where-content {
+        padding-left: 1.5rem;
+    }
+
+    .where-content::before {
+        height: 140px;
+    }
+
+    .where-content h2 {
+        font-size: 1.8rem;
+        line-height: 1.25;
+    }
+
+    .where-content > p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+
+    .where-content h3 {
+        font-size: 1rem;
+    }
+
+    .city-form {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 0.7rem;
+    }
+
+
+
+    .where-image {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 350px to 450px
+======================================== */
+
+@media (max-width: 450px) {
+
+    .where-container {
+        gap: 1.5rem;
+    }
+
+    .where-content {
+        padding-left: 1.2rem;
+    }
+
+    .where-content::before {
+        width: 5px;
+        height: 125px;
+    }
+
+    .where-content h2 {
+        font-size: 1.55rem;
+        line-height: 1.3;
+        margin-bottom: 0.8rem;
+    }
+
+    .where-content > p {
+        font-size: 0.75rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+    }
+
+    .where-content h3 {
+        font-size: 0.95rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .city-form {
+        gap: 0.6rem;
+    }
+
+    .city-form input {
+        padding: 0.65rem 0.9rem;
+        font-size: 0.75rem;
+    }
+
+    .city-form button {
+        padding: 0.65rem 1rem;
+        font-size: 0.7rem;
+    }
+
+    .where-image {
+        height: 220px;
+        border-radius: 10px;
+    }
+}
+
+/* ========================================
+   EXTRA SMALL MOBILE - 350px and below
+======================================== */
+
+@media (max-width: 350px) {
+
+    .where-container {
+        gap: 1.2rem;
+    }
+
+    .where-content {
+        padding-left: 1rem;
+    }
+
+    .where-content::before {
+        width: 4px;
+        height: 115px;
+    }
+
+    .where-content h2 {
+        font-size: 1.4rem;
+        line-height: 1.3;
+    }
+
+    .where-content > p {
+        font-size: 0.7rem;
+    }
+
+    .where-content h3 {
+        font-size: 0.85rem;
+    }
+
+    .city-form input {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.7rem;
+    }
+
+    .city-form button {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.65rem;
+    }
+
+    .where-image {
+        height: 190px;
+    }
+}

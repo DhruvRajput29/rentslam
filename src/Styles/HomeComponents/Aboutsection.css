@@ -1,0 +1,276 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.Aboutsection {
+    width: 100%;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+/* ========================================
+   INNER CONTAINER
+======================================== */
+
+.Aboutsectionmain {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.Aboutsectioncontent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+
+    width: 100%;
+    max-width: 33rem;
+    min-width: 0;
+}
+
+.Aboutsectioncontent h2 {
+    font-size: var(--font-component-title);
+    line-height: 1.3;
+}
+
+.Aboutsectioncontent h2 span {
+    display: block;
+    color: #8050ff;
+}
+
+.Aboutsectioncontent > p {
+    color: #666;
+    font-size: var(--font-component-paragraph);
+    line-height: 1.7;
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.Aboutsectioncontent .purple-btn {
+    display: inline-flex;
+    align-self: flex-start;
+}
+
+/* ========================================
+   RIGHT STATISTICS
+======================================== */
+
+.Aboutsectionstatistics {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 32rem;
+    min-width: 0;
+}
+
+.Aboutsectionstatitem {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+
+    padding: 1.2rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.Aboutsectionstatitem:last-child {
+    border-bottom: none;
+}
+
+/* ========================================
+   STATISTIC ICON
+======================================== */
+
+.Aboutsectionstaticon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.Aboutsectionstaticon img {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+}
+
+/* ========================================
+   STATISTIC CONTENT
+======================================== */
+
+.Aboutsectionstatcontent {
+    min-width: 0;
+}
+
+.Aboutsectionstatcontent h3 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+}
+
+.Aboutsectionstatcontent p {
+    color: #666;
+    font-size: var(--font-component-paragraph);
+    line-height: 1.5;
+}
+
+/* ========================================
+   RESPONSIVE - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .Aboutsectionmain {
+        gap: 3rem;
+    }
+
+    .Aboutsectioncontent {
+        max-width: 30rem;
+    }
+
+    .Aboutsectionstatistics {
+        max-width: 29rem;
+    }
+
+    .Aboutsectionstatitem {
+        gap: 1rem;
+        padding: 1rem 0;
+    }
+
+    .Aboutsectionstaticon img {
+        width: 2.8rem;
+        height: 2.8rem;
+    }
+
+    .Aboutsectionstatcontent h3 {
+        font-size: 1.6rem;
+    }
+
+    .Aboutsectionstatcontent p {
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .Aboutsectionmain {
+        gap: 1.5rem;
+    }
+
+    .Aboutsectioncontent {
+        flex: 1;
+        max-width: none;
+    }
+
+    .Aboutsectionstatistics {
+        flex: 1;
+        max-width: none;
+    }
+
+    .Aboutsectionstatitem {
+        gap: 0.8rem;
+        padding: 1rem 0;
+    }
+
+    .Aboutsectionstaticon img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .Aboutsectionstatcontent h3 {
+        font-size: 1.4rem;
+    }
+
+    .Aboutsectionstatcontent p {
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+
+    .Aboutsectionmain {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+
+    .Aboutsectioncontent {
+        width: 100%;
+        max-width: 100%;
+        gap: 1.2rem;
+    }
+
+    .Aboutsectionstatistics {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .Aboutsectionstatitem {
+        gap: 1rem;
+        padding: 1rem 0;
+    }
+
+    .Aboutsectionstaticon img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .Aboutsectionstatcontent h3 {
+        font-size: 1.4rem;
+    }
+
+    .Aboutsectionstatcontent p {
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .Aboutsectionmain {
+        gap: 1.5rem;
+    }
+
+    .Aboutsectioncontent {
+        gap: 1rem;
+    }
+
+    .Aboutsectionstatitem {
+        gap: 0.8rem;
+        padding: 0.8rem 0;
+    }
+
+    .Aboutsectionstaticon img {
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+
+    .Aboutsectionstatcontent h3 {
+        font-size: 1.25rem;
+    }
+
+    .Aboutsectionstatcontent p {
+        font-size: 0.75rem;
+    }
+}

@@ -1,0 +1,262 @@
+
+/* ========================================
+   REVIEWS CONTAINER
+======================================== */
+
+.reviews-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.2rem;
+    margin-top: 2rem;
+    font-size: 0.7rem;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   TRUSTPILOT AND GOOGLE
+======================================== */
+
+.reviews-trustpilot,
+.reviews-google {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.45rem;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.reviews-trustpilot > span,
+.reviews-google > span {
+    font-weight: 800;
+    flex-shrink: 0;
+    color: grey;
+}
+
+.reviews-trustpilot > span {
+    font-size: 1rem;
+}
+
+.reviews-trustpilot .reviews-trustpilot-title {
+    font-size: 1rem;
+}
+
+.reviews-trustpilot span:nth-child(3),
+.reviews-google > span {
+    font-size: 0.75rem;
+    color: grey;
+}
+
+/* ========================================
+   REVIEW COUNT
+======================================== */
+
+.reviews-google .reviews-count {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #666;
+}
+
+/* ========================================
+   REVIEW BRAND IMAGES
+======================================== */
+
+.reviews-trustpilot > img:not(:last-child),
+.reviews-google > img:not(:last-child) {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   ARROW IMAGES
+======================================== */
+
+.reviews-trustpilot > img:last-child,
+.reviews-google > img:last-child {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-left: 0.2rem;
+}
+
+/* ========================================
+   STAR RATING
+======================================== */
+
+.reviews-container .star-rating,
+.reviews-container .google-star-rating {
+    display: inline-flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    white-space: nowrap;
+    width: max-content;
+    flex-shrink: 0;
+    gap: 0.1rem;
+}
+
+/* ========================================
+   RESPONSIVE - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .reviews-container {
+        gap: 0.7rem 1rem;
+    }
+
+    .reviews-trustpilot > img:not(:last-child),
+    .reviews-google > img:not(:last-child) {
+        width: 1.4rem;
+        height: 1.4rem;
+    }
+
+    .reviews-trustpilot > img:last-child,
+    .reviews-google > img:last-child {
+        width: 1.4rem;
+        height: 1.4rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .reviews-container {
+        gap: 0.7rem;
+        font-size: 0.65rem;
+        margin-top: 1.5rem;
+    }
+
+    .reviews-trustpilot,
+    .reviews-google {
+        gap: 0.35rem;
+    }
+
+    .reviews-trustpilot > img:not(:last-child),
+    .reviews-google > img:not(:last-child) {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+
+    .reviews-trustpilot > img:last-child,
+    .reviews-google > img:last-child {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+
+    .reviews-container .star-rating,
+    .reviews-container .google-star-rating {
+        font-size: 0.65rem;
+    }
+
+    .reviews-trustpilot .reviews-trustpilot-title {
+        font-size: 0.7rem;
+    }
+
+    .reviews-trustpilot span:nth-child(3),
+    .reviews-google > span,
+    .reviews-google .reviews-count {
+        font-size: 0.6rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+
+    .reviews-container {
+        gap: 0.65rem;
+        margin-top: 1rem;
+        font-size: 0.62rem;
+    }
+
+    .reviews-trustpilot,
+    .reviews-google {
+        gap: 0.3rem;
+    }
+
+    .reviews-trustpilot > img:not(:last-child),
+    .reviews-google > img:not(:last-child) {
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+
+    .reviews-trustpilot > img:last-child,
+    .reviews-google > img:last-child {
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+
+    .reviews-trustpilot > span {
+        font-size: 0.85rem;
+    }
+
+    .reviews-trustpilot .reviews-trustpilot-title {
+        font-size: 0.65rem;
+    }
+
+    .reviews-trustpilot span:nth-child(3),
+    .reviews-google > span,
+    .reviews-google .reviews-count {
+        font-size: 0.58rem;
+    }
+
+    .reviews-container .star-rating,
+    .reviews-container .google-star-rating {
+        gap: 0.05rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .reviews-container {
+        gap: 0.5rem;
+        font-size: 0.57rem;
+    }
+
+    .reviews-trustpilot,
+    .reviews-google {
+        gap: 0.25rem;
+    }
+
+    .reviews-trustpilot > img:not(:last-child),
+    .reviews-google > img:not(:last-child) {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .reviews-trustpilot > img:last-child,
+    .reviews-google > img:last-child {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .reviews-trustpilot > span {
+        font-size: 0.75rem;
+    }
+
+    .reviews-trustpilot .reviews-trustpilot-title {
+        font-size: 0.6rem;
+    }
+
+    .reviews-trustpilot span:nth-child(3),
+    .reviews-google > span,
+    .reviews-google .reviews-count {
+        font-size: 0.55rem;
+    }
+}

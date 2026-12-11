@@ -1,0 +1,446 @@
+.Cityoverviewfirst .container {
+    margin-top: 2rem;
+}
+
+/* ========================================
+   CITY OVERVIEW MAIN
+======================================== */
+
+.Cityoverviewfirst {
+    width: 100%;
+}
+
+.Cityoverviewfirstmain {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+
+/* ========================================
+   TOP HEADING
+======================================== */
+
+.Cityoverviewfirstmaintop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.Cityoverviewfirstmaintop h1 {
+    font-size: var(--font-component-title);
+    color: #080808;
+    line-height: 1.2;
+}
+
+.Cityoverviewfirstmaintop h1 span {
+    color: #8050ff;
+}
+
+.Cityoverviewfirstmaintop p {
+    max-width: 55rem;
+    font-size: var(--font-component-paragraph);
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+
+/* ========================================
+   SEARCH AND FILTER
+======================================== */
+
+.Cityoverviewfirstmainfilter {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+}
+
+.Cityoverviewsearch {
+    width: 19rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    border: 1px solid #222;
+    border-radius: 2rem;
+    padding: 0 1rem;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15);
+}
+
+.Cityoverviewsearch input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.85rem;
+    color: #080808;
+}
+
+.Cityoverviewsearch button {
+    background: transparent;
+    color: #080808;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: none;
+}
+
+.Cityoverviewsearch button:hover {
+    background: transparent;
+    transform: none;
+    box-shadow: none;
+}
+
+.Cityoverviewprovince {
+    min-width: 7rem;
+    height: 3rem;
+    padding: 0 1rem;
+    border: 1px solid #222;
+    border-radius: 2rem;
+    background: #fff;
+    color: #080808;
+    font-size: 0.85rem;
+    outline: none;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   CITY CARDS
+======================================== */
+
+.Cityoverviewfirstcards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.Cityoverviewprovince {
+    min-width: 9rem;
+    height: 3rem;
+    padding: 0 2.5rem 0 1rem;
+    border: 1px solid #222;
+    border-radius: 2rem;
+    background-color: #fff;
+    color: #080808;
+    font-size: 0.85rem;
+    outline: none;
+    cursor: pointer;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23080808' stroke-width='1.5'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+}
+
+.Cityoverviewprovince option {
+    background-color: #ffffff;
+    color: #080808;
+    padding: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.Cityoverviewprovince option:checked {
+    background-color: #ffffff;
+    color: #080808;
+}
+
+.Cityoverviewcard {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #e8e8e8;
+    border-radius: 0.65rem;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.Cityoverviewcard:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================================
+   CITY IMAGE
+======================================== */
+
+.Cityoverviewcardimage {
+    width: 100%;
+    aspect-ratio: 1.5 / 1;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.Cityoverviewcardimage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ========================================
+   CITY CARD CONTENT
+======================================== */
+
+.Cityoverviewcardcontent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1rem;
+    gap: 1rem;
+}
+
+.Cityoverviewcardcontent h3 {
+    font-size: 1.1rem;
+    color: #080808;
+}
+
+/* ARROW BUTTON */
+
+.Cityoverviewcardcontent button {
+    width: 2.3rem;
+    height: 2.3rem;
+    min-width: 2.3rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Cityoverviewcardcontent button img {
+    height: 2.5rem;
+    width: 2.5rem;
+    object-fit: contain;
+}
+
+.Cityoverviewcardcontent button:hover {
+    background: #6938e8;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   EMPTY RESULT
+======================================== */
+
+.Cityoverviewempty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
+
+
+/* ========================================
+   PAGINATION
+======================================== */
+
+.Cityoverviewpagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.Cityoverviewpagination button {
+    padding: 0.3rem;
+    background: transparent;
+    color: #080808;
+    border: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.Cityoverviewpagination button:hover {
+    background: transparent;
+    color: #8050ff;
+    transform: none;
+    box-shadow: none;
+}
+
+.Cityoverviewpagination button.active {
+    color: #8050ff;
+    font-weight: 700;
+}
+
+.Cityoverviewpagination button:disabled {
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+.Cityoverviewpagination span {
+    font-size: 0.85rem;
+}
+
+
+/* ========================================
+   RESPONSIVE - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .Cityoverviewfirstmain {
+        gap: 2.5rem;
+    }
+
+
+    .Cityoverviewfirstmaintop p {
+        max-width: 44rem;
+    }
+
+    .Cityoverviewfirstcards {
+        gap: 1rem;
+    }
+
+    .Cityoverviewcardcontent {
+        padding: 0.8rem;
+    }
+
+    .Cityoverviewcardcontent h3 {
+        font-size: 1rem;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .Cityoverviewfirstmain {
+        gap: 2rem;
+    }
+
+
+    .Cityoverviewfirstmaintop p {
+        max-width: 37rem;
+    }
+
+    .Cityoverviewfirstmainfilter {
+        justify-content: space-between;
+    }
+
+    .Cityoverviewsearch {
+        width: 65%;
+    }
+
+    .Cityoverviewfirstcards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .Cityoverviewcardcontent h3 {
+        font-size: 0.95rem;
+    }
+
+    .Cityoverviewcardcontent button {
+        width: 2rem;
+        height: 2rem;
+        min-width: 2rem;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+
+    .Cityoverviewfirstmain {
+        gap: 1.5rem;
+    }
+
+    .Cityoverviewfirstmaintop {
+        gap: 0.8rem;
+    }
+
+
+    .Cityoverviewfirstmainfilter {
+        gap: 0.6rem;
+    }
+
+    .Cityoverviewsearch {
+        width: 65%;
+        height: 2.7rem;
+        padding: 0 0.8rem;
+    }
+
+    .Cityoverviewprovince {
+        min-width: 0;
+        width: 35%;
+        height: 2.7rem;
+        padding: 0 0.6rem;
+        font-size: 0.75rem;
+    }
+
+    .Cityoverviewfirstcards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .Cityoverviewcardimage {
+        aspect-ratio: 1.6 / 1;
+    }
+
+    .Cityoverviewpagination {
+        gap: 0.5rem;
+    }
+
+    .Cityoverviewprovince {
+        width: 40%;
+        min-width: 0;
+        padding: 0 1.8rem 0 0.7rem;
+        font-size: 0.75rem;
+        background-position: right 0.6rem center;
+
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+
+    .Cityoverviewsearch {
+        height: 2.5rem;
+    }
+
+    .Cityoverviewprovince {
+        height: 2.5rem;
+        font-size: 0.7rem;
+    }
+
+    .Cityoverviewcardcontent {
+        padding: 0.7rem 0.8rem;
+    }
+
+    .Cityoverviewcardcontent h3 {
+        font-size: 0.9rem;
+    }
+
+    .Cityoverviewpagination {
+        gap: 0.35rem;
+    }
+}

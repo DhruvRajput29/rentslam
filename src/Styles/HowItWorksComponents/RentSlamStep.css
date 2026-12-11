@@ -1,0 +1,599 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.rs-walkthrough-section {
+    width: 100%;
+    height: 400vh;
+    background: #fff;
+    box-sizing: border-box;
+    overflow: clip;
+}
+
+/* ========================================
+   GLOBAL CONTAINER
+======================================== */
+
+.rs-walkthrough-inner {
+    width: 100%;
+    max-width: 1312px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   STICKY STAGE
+======================================== */
+
+.rs-walkthrough-stage {
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   MAIN GRID
+======================================== */
+
+.rs-walkthrough-container {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: clamp(1.5rem, 4vw, 4rem);
+
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   LEFT SIDE
+======================================== */
+
+.rs-walkthrough-content {
+    width: 100%;
+    min-width: 0;
+
+    position: relative;
+    overflow: visible;
+}
+
+.rs-walkthrough-track {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+
+    animation: rsWalkthroughMoveUp
+        0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+
+@keyframes rsWalkthroughMoveUp {
+    from {
+        transform: translateY(80px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ========================================
+   ALL STEPS
+======================================== */
+
+.rs-walkthrough-step {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 15px;
+    padding: 1rem 0;
+
+    border-bottom: 1px solid #eee;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition:
+        padding 0.65s ease,
+        gap 0.65s ease,
+        transform 0.65s ease;
+}
+
+.rs-walkthrough-step:focus-visible {
+    outline: 2px solid #0865ed;
+    outline-offset: 4px;
+    border-radius: 0.25rem;
+}
+
+/* ========================================
+   STEP NUMBER
+======================================== */
+
+.rs-walkthrough-number {
+    flex-shrink: 0;
+
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    transition:
+        font-size 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        color 0.65s ease,
+        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rs-walkthrough-number.blue {
+    color: #0865ed;
+}
+
+.rs-walkthrough-number.sky {
+    color: #78d6c9;
+}
+
+.rs-walkthrough-number.orange {
+    color: #ffbd70;
+}
+
+.rs-walkthrough-number.pink {
+    color: #edb4f4;
+}
+
+/* ========================================
+   STEP INFORMATION
+======================================== */
+
+.rs-walkthrough-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.rs-walkthrough-information h3 {
+    font-size: 1rem;
+    line-height: 1.3;
+
+    color: #aaa;
+    margin: 0;
+
+    transition:
+        font-size 0.65s ease,
+        color 0.65s ease;
+}
+
+/* ========================================
+   ACTIVE STEP
+======================================== */
+
+.rs-walkthrough-step.active {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 0;
+    padding: 1.2rem 0 2rem;
+}
+
+.rs-walkthrough-step.active
+.rs-walkthrough-number {
+    font-size: 3.8rem;
+
+    margin-bottom: 0.5rem;
+
+    animation: rsWalkthroughNumberGrow
+        0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rs-walkthrough-step.active
+.rs-walkthrough-information h3 {
+    font-size: 2rem;
+    color: #111;
+}
+
+/* ========================================
+   NUMBER ANIMATION
+======================================== */
+
+@keyframes rsWalkthroughNumberGrow {
+    0% {
+        transform: scale(0.65);
+        opacity: 0.4;
+    }
+
+    70% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ========================================
+   DESCRIPTION
+======================================== */
+
+.rs-walkthrough-information p {
+    max-width: 420px;
+
+    margin-top: 1.2rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.7;
+
+    color: #666;
+
+    animation: rsWalkthroughShowDescription
+        0.65s ease both;
+}
+
+@keyframes rsWalkthroughShowDescription {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   RIGHT SIDE
+======================================== */
+
+.rs-walkthrough-visual {
+    position: relative;
+
+    width: 100%;
+    height: 80vh;
+    min-height: 400px;
+
+    overflow: hidden;
+}
+
+/* ========================================
+   MOCKUP IMAGE CONTAINER
+======================================== */
+
+.rs-walkthrough-mockup-images {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+}
+
+/* ========================================
+   BACKGROUND COLOR
+======================================== */
+
+.rs-walkthrough-background {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 28%;
+
+    border-radius: 16px 16px 0 0;
+
+    transition: background-color 0.8s ease;
+}
+
+.rs-walkthrough-background.blue {
+    background-color: #0865ed;
+}
+
+.rs-walkthrough-background.sky {
+    background-color: #78d6c9;
+}
+
+.rs-walkthrough-background.orange {
+    background-color: #ffbd70;
+}
+
+.rs-walkthrough-background.pink {
+    background-color: #edb4f4;
+}
+
+/* ========================================
+   IPHONE MOCKUP
+======================================== */
+
+.rs-walkthrough-mobile-mockup {
+    position: absolute;
+
+    width: 55%;
+    max-width: 350px;
+    height: auto;
+
+    top: 28%;
+    left: 24%;
+
+    z-index: 2;
+
+    object-fit: contain;
+
+    transition:
+        top 0.3s ease,
+        width 0.3s ease,
+        left 0.3s ease;
+}
+
+/* ========================================
+   SMALL DESKTOP / LAPTOP
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .rs-walkthrough-container {
+        gap: 2rem;
+    }
+
+    .rs-walkthrough-mobile-mockup {
+        top: 20%;
+    }
+}
+
+/* ========================================
+   TABLET
+   651px - 850px
+======================================== */
+
+@media (max-width: 850px) and (min-width: 651px) {
+
+    .rs-walkthrough-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .rs-walkthrough-step {
+        gap: 0.7rem;
+        padding: 0.85rem 0;
+    }
+
+    .rs-walkthrough-number {
+        font-size: 1.3rem;
+    }
+
+    .rs-walkthrough-information h3 {
+        font-size: 0.9rem;
+    }
+
+    .rs-walkthrough-step.active {
+        padding: 1rem 0 1.5rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-number {
+        font-size: 3rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-information h3 {
+        font-size: 1.35rem;
+    }
+
+    .rs-walkthrough-information p {
+        font-size: 0.8rem;
+        line-height: 1.55;
+    }
+
+    .rs-walkthrough-visual {
+        height: 65vh;
+        min-height: 350px;
+    }
+
+    .rs-walkthrough-mobile-mockup {
+        width: 65%;
+        top: 4%;
+        left: 20%;
+    }
+}
+
+/* ========================================
+   MOBILE
+   451px - 650px
+======================================== */
+
+@media (max-width: 650px) and (min-width: 451px) {
+
+    .rs-walkthrough-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .rs-walkthrough-step {
+        padding: 0.85rem 0;
+        gap: 0.7rem;
+    }
+
+    .rs-walkthrough-number {
+        font-size: 1.3rem;
+    }
+
+    .rs-walkthrough-information h3 {
+        font-size: 0.9rem;
+    }
+
+    .rs-walkthrough-step.active {
+        padding: 1rem 0 1.2rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-number {
+        font-size: 3rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-information h3 {
+        font-size: 1.35rem;
+    }
+
+    .rs-walkthrough-information p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+        margin-top: 0.8rem;
+    }
+
+    .rs-walkthrough-visual {
+        height: 35vh;
+        min-height: 230px;
+    }
+
+    .rs-walkthrough-mobile-mockup {
+        width: 45%;
+        max-width: 260px;
+
+        top: 0;
+        left: 27.5%;
+    }
+}
+
+/* ========================================
+   MOBILE
+   381px - 450px
+======================================== */
+
+@media (max-width: 450px) and (min-width: 381px) {
+
+    .rs-walkthrough-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .rs-walkthrough-step {
+        padding: 0.8rem 0;
+        gap: 0.65rem;
+    }
+
+    .rs-walkthrough-number {
+        font-size: 1.2rem;
+    }
+
+    .rs-walkthrough-information h3 {
+        font-size: 0.85rem;
+    }
+
+    .rs-walkthrough-step.active {
+        padding: 1rem 0 1.2rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-number {
+        font-size: 2.8rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-information h3 {
+        font-size: 1.1rem;
+    }
+
+    .rs-walkthrough-information p {
+        font-size: 0.75rem;
+        line-height: 1.5;
+        margin-top: 0.8rem;
+    }
+
+    .rs-walkthrough-visual {
+        height: 35vh;
+        min-height: 230px;
+    }
+
+    .rs-walkthrough-mobile-mockup {
+        width: 45%;
+        max-width: 240px;
+
+        top: 0;
+        left: 27.5%;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+   380px AND BELOW
+======================================== */
+
+@media (max-width: 380px) {
+
+    .rs-walkthrough-container {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .rs-walkthrough-step {
+        padding: 0.7rem 0;
+        gap: 0.55rem;
+    }
+
+    .rs-walkthrough-number {
+        font-size: 1.1rem;
+    }
+
+    .rs-walkthrough-information h3 {
+        font-size: 0.78rem;
+        line-height: 1.3;
+    }
+
+    .rs-walkthrough-step.active {
+        padding: 0.85rem 0 1rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-number {
+        font-size: 2.4rem;
+        margin-bottom: 0.35rem;
+    }
+
+    .rs-walkthrough-step.active
+    .rs-walkthrough-information h3 {
+        font-size: 1rem;
+        line-height: 1.3;
+    }
+
+    .rs-walkthrough-information p {
+        font-size: 0.7rem;
+        line-height: 1.5;
+        margin-top: 0.65rem;
+    }
+
+    .rs-walkthrough-visual {
+        height: 30vh;
+        min-height: 200px;
+    }
+
+    .rs-walkthrough-mobile-mockup {
+        width: 45%;
+        max-width: 200px;
+
+        top: 0;
+        left: 27.5%;
+    }
+}

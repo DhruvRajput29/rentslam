@@ -1,0 +1,128 @@
+
+/* ========================================
+   GOOGLE TRANSLATE SELECTOR
+======================================== */
+
+#google_translate_element {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 130px;
+    min-height: 40px;
+}
+
+#google_translate_element .goog-te-gadget {
+    font-family: inherit !important;
+    font-size: 0 !important;
+}
+
+#google_translate_element .goog-te-combo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: auto;
+    padding: 0.5rem 1rem;
+
+    border: 1px solid #8050ff;
+    border-radius: 25px;
+
+    background-color: #f5f1ff;
+    color: #24134a;
+
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    outline: none;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* ========================================
+   FOCUS EFFECT
+======================================== */
+
+#google_translate_element .goog-te-combo:focus {
+    border-color: #8050ff;
+    box-shadow: 0 0 0 3px rgba(128, 80, 255, 0.12);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+/* 1030px */
+@media (max-width: 1030px) {
+    #google_translate_element .goog-te-combo {
+        font-size: 0.8rem;
+        width: 10rem;
+    }
+}
+
+/* 770px */
+@media (max-width: 770px) {
+    #google_translate_element .goog-te-combo {
+        font-size: 0.8rem;
+    }
+}
+
+/* 430px */
+@media (max-width: 430px) {
+    #google_translate_element .goog-te-combo {
+        font-size: 0.7rem;
+        width: 9rem;
+    }
+}
+@media (max-width: 380px) {
+    #google_translate_element .goog-te-combo {
+        font-size: 0.6rem;
+        padding: 0.4rem 0.5rem;
+        width: 7rem;
+        
+    }
+    #google_translate_element{
+        margin-right: 0rem;
+    }
+}
+
+/* ========================================
+   GOOGLE TRANSLATE BANNER
+======================================== */
+
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+/* ========================================
+   GOOGLE TRANSLATE EXTRA TEXT
+======================================== */
+
+/* Hide extra text inside the selector */
+#google_translate_element .goog-te-gadget > span {
+    display: none !important;
+}
+
+/* ========================================
+   PREVENT PAGE SHIFTING
+======================================== */
+
+body {
+    top: 0 !important;
+    position: static !important;
+}
+
+html {
+    margin-top: 0 !important;
+}
+
+/* Prevent extra Google Translate element */
+body > .skiptranslate {
+    display: none !important;
+}

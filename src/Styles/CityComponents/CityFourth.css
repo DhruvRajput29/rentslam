@@ -1,0 +1,355 @@
+
+/* ========================================
+   CITY FORTH MAIN SECTION
+======================================== */
+
+.Cityforthsection {
+    width: 100%;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   INNER CONTAINER
+======================================== */
+
+.Cityforthmain {
+    width: 100%;
+    max-width: 1312px;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+.Cityforthtitle {
+    text-align: center;
+    font-size: 3rem;
+    margin: 0 0 3rem;
+
+    color: #000;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.Cityforthtitle span {
+    color: #8050ff;
+}
+
+/* ========================================
+   STEP NAVIGATION
+======================================== */
+
+.Cityforthsteps {
+    width: 100%;
+    margin-bottom: 2.8rem;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* STEP CARD */
+
+.Cityforthstep {
+    width: 100%;
+    min-width: 0;
+    min-height: 3.5rem;
+    padding: 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.8rem;
+
+    border: 1px solid #d5d5d5;
+    border-radius: 0.6rem;
+
+    background: #f8f8f8;
+    box-sizing: border-box;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* ACTIVE CARD */
+
+.Cityforthstep.active {
+    padding: 0.9rem;
+    border-color: #222;
+    box-shadow: 0 3px 0 #000;
+}
+
+/* CARD HOVER */
+
+.Cityforthstep:hover {
+    border-color: #222;
+}
+
+/* STEP ICON */
+
+.Cityforthstep img {
+    width: clamp(1.8rem, 2.5vw, 2.5rem);
+    height: clamp(1.8rem, 2.5vw, 2.4rem);
+
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* STEP TEXT */
+
+.Cityforthstep p {
+    margin: 0;
+
+    color: #111;
+    font-size: clamp(0.75rem, 1vw, 1rem);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* ========================================
+   CONTENT LAYOUT
+======================================== */
+
+.Cityforthcontent {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+
+    align-items: stretch;
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+/* ========================================
+   LEFT TEXT CONTENT
+======================================== */
+
+.Cityforthtext {
+    width: 100%;
+    max-width: 27rem;
+}
+
+.Cityforthtext h2 {
+    margin: 0 0 1rem;
+
+    color: #000;
+    font-size: clamp(1.5rem, 2vw, 1.8rem);
+    line-height: 1.3;
+}
+
+.Cityforthtext p {
+    margin: 0;
+
+    color: #444;
+    font-size: clamp(0.82rem, 1vw, 0.9rem);
+    line-height: 1.65;
+}
+
+/* DESCRIPTION */
+
+.Cityforthdescription {
+    margin-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.Cityforthdescription h3 {
+    margin: 0 0 1rem;
+
+    color: #000;
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    line-height: 1.4;
+}
+
+/* ========================================
+   RIGHT IMAGE CONTENT
+======================================== */
+
+.Cityforthright {
+    width: 100%;
+    min-width: 0;
+}
+
+.Cityforthright img {
+    display: block;
+
+    width: 100%;
+    height: 85%;
+
+    border-radius: 0.5rem;
+    object-fit: cover;
+}
+
+/* ========================================
+   LAPTOP - 1280px
+======================================== */
+
+@media (max-width: 1280px) {
+
+    .Cityforthsteps {
+        gap: 1.5rem;
+    }
+
+    .Cityforthcontent {
+        gap: 3rem;
+    }
+
+    .Cityforthstep {
+        padding: 0.7rem;
+    }
+}
+
+/* ========================================
+   SMALL LAPTOP - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .Cityforthsteps {
+        gap: 1rem;
+    }
+
+    .Cityforthstep {
+        gap: 0.5rem;
+    }
+
+    .Cityforthcontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .Cityforthtext h2 {
+        font-size: 1.55rem;
+    }
+
+    .Cityforthright img {
+        height: 90%;
+    }
+}
+
+/* ========================================
+   TABLET - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .Cityforthcontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+
+    .Cityforthtitle {
+        font-size: 2.2rem;
+    }
+
+    .Cityforthstep.active {
+        padding: 0.9rem;
+        border-color: #222;
+        box-shadow: 0 3px 0 #000;
+    }
+
+    .Cityforthstep p {
+        font-size: 0.8rem;
+    }
+
+    .Cityforthtext {
+        max-width: none;
+    }
+
+    .Cityforthright {
+        height: 100%;
+    }
+
+    .Cityforthright img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+/* ========================================
+   MOBILE - 600px
+======================================== */
+
+@media (max-width: 600px) {
+
+    .Cityforthcontent {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .Cityforthtext {
+        max-width: none;
+    }
+
+    .Cityforthsteps {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Cityforthstep.active {
+        padding: 0.5rem;
+    }
+
+    .Cityforthright {
+        width: 100%;
+        height: auto;
+    }
+
+    .Cityforthright img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .Cityforthtitle {
+        font-size: 1.7rem;
+    }
+
+    .Cityforthstep img {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    .Cityforthstep p {
+        font-size: 0.75rem;
+    }
+
+    .Cityforthtext h2 {
+        font-size: 1.4rem;
+    }
+
+    .Cityforthtext p {
+        font-size: 0.78rem;
+    }
+
+    .Cityforthdescription h3 {
+        font-size: 0.95rem;
+    }
+
+    .Cityforthright img {
+        aspect-ratio: 1 / 0.9;
+    }
+}
+
+/* ========================================
+   CONTAINER SPACING
+======================================== */
+
+.Cityforthsection .container {
+    margin-top: 2rem;
+}

@@ -1,0 +1,129 @@
+
+/* ========================================
+   CONTACT SECOND
+======================================== */
+
+.Contactsecond {
+    background: #F8F8F8;
+    overflow: hidden;
+}
+
+.Contactsecondmain {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.Contactsecondmaindata {
+    display: flex;
+    flex-direction: column;
+    gap: 1.9rem;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    background: #FFFFFF;
+    flex: 1;
+    min-width: 0;
+}
+
+.Contactsecondmaindata img {
+    height: 2.5rem;
+    width: 2.2rem;
+}
+
+.Contactsecondmaindata > div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+/* ========================================
+   RESPONSIVE - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+
+    .Contactsecondmain {
+        gap: 1rem;
+    }
+
+    .Contactsecondmaindata {
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE - 770px
+======================================== */
+
+@media (max-width: 770px) {
+
+    .Contactsecondmain {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .Contactsecondmaindata {
+        padding: 1.5rem;
+        gap: 1.3rem;
+    }
+
+    .Contactsecondmaindata:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+
+    .Contactsecondmain {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .Contactsecondmaindata {
+        padding: 1.5rem;
+        gap: 1.2rem;
+    }
+
+    .Contactsecondmaindata:last-child {
+        grid-column: auto;
+    }
+
+    .Contactsecondmaindata img {
+        height: 2.2rem;
+        width: 2rem;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+    .Contactsecondmain {
+        gap: 0.8rem;
+    }
+
+    .Contactsecondmaindata {
+        padding: 1.2rem;
+        gap: 1rem;
+    }
+
+    .Contactsecondmaindata img {
+        height: 2rem;
+        width: 1.8rem;
+    }
+
+}

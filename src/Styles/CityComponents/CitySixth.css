@@ -1,0 +1,85 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.Citysixthmain {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+}
+.Citysixthmain h1{
+    font-size: var(--font-component-title);
+}
+
+/* ========================================
+   GRAPH
+======================================== */
+
+.graph {
+    width: 100%;
+    border: 1px solid #C6C6C6;
+    padding: 1rem;
+    border-radius: 2rem;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   RESPONSIVE - 1030px
+======================================== */
+
+@media (max-width: 1030px) {
+    .Citysixthmain {
+        gap: 2rem;
+    }
+
+    .graph {
+        padding: 0.9rem;
+        border-radius: 1.7rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 770px
+======================================== */
+
+@media (max-width: 770px) {
+    .Citysixthmain {
+        gap: 1.7rem;
+    }
+
+    .graph {
+        padding: 0.8rem;
+        border-radius: 1.4rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 430px
+======================================== */
+
+@media (max-width: 430px) {
+    .Citysixthmain {
+        gap: 1.3rem;
+    }
+
+    .graph {
+        padding: 0.6rem;
+        border-radius: 1rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - 380px
+======================================== */
+
+@media (max-width: 380px) {
+    .Citysixthmain {
+        gap: 1rem;
+    }
+
+    .graph {
+        padding: 0.4rem;
+        border-radius: 0.8rem;
+    }
+}

@@ -1,0 +1,307 @@
+
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.rental-agent-form-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 2.5rem 1rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: #f8f8f8;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   FORM CONTAINER
+======================================== */
+
+.rental-agent-form-container {
+    width: 100%;
+    max-width: 38rem;
+    margin-inline: auto;
+}
+
+/* ========================================
+   FORM
+======================================== */
+
+.rental-agent-form {
+    width: 100%;
+    padding: 2rem 2.5rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+
+    background: #fff;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   FORM HEADER
+======================================== */
+
+.rental-agent-form-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 0.2rem;
+}
+
+.rental-agent-form-header h1 {
+    margin: 0;
+    font-size: 1.7rem;
+    line-height: 1.2;
+
+    color: #222;
+}
+
+.rental-agent-form-header p {
+    margin: 0;
+
+    font-size: 0.72rem;
+    line-height: 1.5;
+
+    color: #777;
+}
+
+/* ========================================
+   FORM GROUP
+======================================== */
+
+.rental-agent-form-group {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.rental-agent-form-group label {
+    font-family: "Inter", sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    color: #222;
+}
+
+.rental-agent-form-group label span {
+    color: #e54848;
+}
+
+.rental-agent-form-group small {
+    font-family: "Inter", sans-serif;
+    font-size: 0.7rem;
+    line-height: 1.4;
+
+    color: #777;
+}
+
+/* ========================================
+   INPUTS AND SELECTS
+======================================== */
+
+.rental-agent-form-group input,
+.rental-agent-form-group select,
+.rental-agent-form-group textarea {
+    width: 100%;
+    min-width: 0;
+    height: 2.4rem;
+    padding: 0.5rem 0.7rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.78rem;
+
+    color: #333;
+    background: #fff;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 0.15rem;
+
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.rental-agent-form-group input:focus,
+.rental-agent-form-group select:focus,
+.rental-agent-form-group textarea:focus {
+    border-color: #8050ff;
+}
+
+.rental-agent-form-group select {
+    cursor: pointer;
+}
+
+/* ========================================
+   PHONE INPUT
+======================================== */
+
+.rental-agent-phone-fields {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.rental-agent-phone-fields select {
+    width: 7rem;
+    flex-shrink: 0;
+}
+
+.rental-agent-phone-fields input {
+    flex: 1;
+}
+
+/* ========================================
+   TEXTAREA
+======================================== */
+
+.rental-agent-form-group textarea {
+    height: 6rem;
+    resize: vertical;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.rental-agent-submit-button {
+    width: 100%;
+    padding: 0.85rem 1rem;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    color: #fff;
+    background: #8050ff;
+
+    border: none;
+    border-radius: 0.3rem;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.rental-agent-submit-button:hover {
+    background: #6940dc;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 770px) {
+    .rental-agent-form-section {
+        padding: 2rem 1.5rem;
+    }
+
+    .rental-agent-form-container {
+        max-width: 34rem;
+    }
+
+    .rental-agent-form {
+        padding: 2rem;
+        gap: 1.1rem;
+    }
+
+    .rental-agent-form-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .rental-agent-form-group label {
+        font-size: 0.76rem;
+    }
+
+    .rental-agent-form-group small {
+        font-size: 0.7rem;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 550px) {
+    .rental-agent-form-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .rental-agent-form {
+        padding: 1.5rem 1.2rem;
+        gap: 1rem;
+    }
+
+    .rental-agent-form-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .rental-agent-form-header p {
+        font-size: 0.7rem;
+    }
+
+    .rental-agent-form-group label {
+        font-size: 0.75rem;
+    }
+
+    .rental-agent-form-group small {
+        font-size: 0.68rem;
+    }
+
+    .rental-agent-form-group input,
+    .rental-agent-form-group select,
+    .rental-agent-form-group textarea {
+        font-size: 0.75rem;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+    .rental-agent-form-section {
+        padding: 1rem 0.7rem;
+    }
+
+    .rental-agent-form {
+        padding: 1.2rem 1rem;
+        gap: 0.9rem;
+    }
+
+    .rental-agent-form-header h1 {
+        font-size: 1.35rem;
+    }
+
+    .rental-agent-form-header p {
+        font-size: 0.66rem;
+    }
+
+    .rental-agent-form-group label {
+        font-size: 0.72rem;
+    }
+
+    .rental-agent-form-group small {
+        font-size: 0.65rem;
+    }
+
+    .rental-agent-form-group input,
+    .rental-agent-form-group select,
+    .rental-agent-form-group textarea {
+        height: 2.2rem;
+        font-size: 0.72rem;
+    }
+
+    .rental-agent-form-group textarea {
+        height: 5.5rem;
+    }
+
+    .rental-agent-phone-fields select {
+        width: 6.5rem;
+    }
+}

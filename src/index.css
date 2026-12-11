@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+}
+
+body {
+
+    background: #fff;
+}
+
+:root {
+    --font-component-title: 3.5rem;
+    --font-component-paragraph: 1.2rem;
+}
+
+/* ========================================
+   COMMON BUTTON
+======================================== */
+
+.common-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 0.5rem 1rem;
+
+    background-color: #7D52F4;
+    color: #FFFFFF;
+
+    border: 1.2px solid #111111;
+    border-radius: 2rem;
+
+    box-shadow: 0 4px 0 #111111;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.input-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 1rem 1.5rem;
+
+    background-color: #7D52F4;
+    color: #FFFFFF;
+
+    border: 1.2px solid #111111;
+    border-radius: 2rem;
+
+    box-shadow: 0 4px 0 #111111;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* ========================================
+   BUTTON IMAGE
+======================================== */
+
+.commonbtn-img {
+    width: 0.65rem;
+    height: 0.7rem;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.inputbtn-img {
+    width: 0.7rem;
+    height: 0.8rem;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* ========================================
+   HOVER EFFECT
+======================================== */
+
+.common-btn:hover,
+.input-btn:hover {
+    background-color: #6938E8;
+    border-color: #111111;
+
+    transform: translateY(-1px);
+    box-shadow: 0 0px 0px #111111;
+}
+
+
+/* ========================================
+   ACTIVE EFFECT
+======================================== */
+
+.common-btn:active,
+.input-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #111111;
+}
+
+.inputbox {
+    font-size: 1.3rem;
+    padding: 0.8rem 1.3rem;
+    border-radius: 2rem;
+    width: 100%;
+    border: 1px solid #000000;
+    background: white;
+}
+
+.inputbox:focus {
+    border-color: #7D52F4;
+}
+
+/* ========================================
+   COMMON ICON
+======================================== */
+
+
+@media(max-width:1030px) {
+    :root {
+
+        --font-component-title: 3rem;
+        --font-component-paragraph: 0.9rem;
+    }
+
+    .common-btn {
+        font-size: 1rem;
+    }
+
+    .commonbtn-img {
+        width: 0.6rem;
+        height: 0.7rem;
+    }
+
+    .inputbox {
+        font-size: 1.1rem;
+        padding: 0.8rem 1.2rem;
+
+    }
+
+    .input-btn {
+        font-size: 1rem;
+        padding: 0.8rem 1.2rem;
+    }
+}
+
+@media(max-width:770px) {
+    :root {
+
+        --font-component-title: 2.2rem;
+        --font-component-paragraph: 0.8rem;
+    }
+
+    .common-btn {
+        font-size: 0.9rem;
+    }
+
+    .commonbtn-img {
+        width: 0.6rem;
+        height: 0.7rem;
+    }
+
+    .inputbox {
+        font-size: 0.8rem;
+        padding: 0.5rem 0.8rem;
+
+    }
+
+    .input-btn {
+        font-size: 0.8rem;
+        padding: 0.5rem 0.8rem;
+    }
+
+    .inputbtn-img {
+        width: 0.6rem;
+        height: 0.6rem;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+}
+
+@media(max-width:430px) {
+    :root {
+
+        --font-component-title: 2rem;
+        --font-component-paragraph: 0.78rem;
+    }
+
+    .common-btn {
+        font-size: 0.9rem;
+    }
+
+    .commonbtn-img {
+        width: 0.6rem;
+        height: 0.7rem;
+    }
+
+    .inputbox {
+        font-size: 0.9rem;
+        padding: 0.4rem 1rem;
+    }
+
+    .input-btn {
+        font-size: 0.78rem;
+        padding: 0.4rem 0.7rem;
+    }
+
+    .inputbtn-img {
+        width: 0.5rem;
+        height: 0.6rem;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
+}
+
+@media(max-width:330px) {
+    :root {
+
+        --font-component-title: 1.7rem;
+        --font-component-paragraph: 0.75rem;
+    }
+}
