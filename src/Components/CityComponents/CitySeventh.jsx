@@ -1,5 +1,5 @@
 import "../../Styles/CityComponents/CitySeventh.css"
-import bgimg from "../../images/CityComponents/Image-5.webp"
+import bgimg from "../../images/CityComponents/Image-5.optimized.webp"
 const CitySeventh =()=>{
     return(
         <>

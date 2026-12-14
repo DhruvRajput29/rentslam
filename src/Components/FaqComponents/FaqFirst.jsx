@@ -3,7 +3,7 @@ import { useState } from "react";
 import "../../Styles/FaqComponents/FaqFirst.css";
 
 import arrow from "../../svgs/Vector.svg";
-import bgimg from "../../images/faqcomponents/Frame 427319113.webp";
+import bgimg from "../../images/faqcomponents/Frame 427319113.optimized.webp";
 
 // FAQ DATA
 const faqData = [

@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "../../Styles/ContactComponents/Contactfirst.css";
 
-import bgimg from "../../images/ContactComponents/contactbgimg.webp";
+import bgimg from "../../images/ContactComponents/contactbgimg.optimized.webp";
 
 // FAQ DATA
 const faqData = [

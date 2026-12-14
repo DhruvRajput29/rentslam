@@ -1,4 +1,4 @@
-import bgimg from "../../images/RealestateagentPage/Image (1).webp";
+import bgimg from "../../images/RealestateagentPage/Image (1).optimized.webp";
 import "../../Styles/RealestateagentComponents/CostAndBenefits.css"
 const CostAndBenefits=()=>{
     return(

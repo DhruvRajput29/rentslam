@@ -5,10 +5,10 @@ import Googlerating from "../../svgs/googlerating";
 import google from "../../svgs/google.svg";
 
 import person1 from "../../images/successslider/1.webp";
-import person2 from "../../images/successslider/2.webp";
+import person2 from "../../images/successslider/2.optimized.webp";
 import person3 from "../../images/successslider/3.webp";
-import person4 from "../../images/successslider/4.webp";
-import person5 from "../../images/successslider/5.webp";
+import person4 from "../../images/successslider/4.optimized.webp";
+import person5 from "../../images/successslider/5.optimized.webp";
 
 const TestimonialsSecond = () => {
 

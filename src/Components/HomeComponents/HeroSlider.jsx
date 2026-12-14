@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../../Styles/HomeComponents/HeroSlider.css"
-import kevin from "../../images/kevin.webp"
-import sophia from "../../images/sophia.webp"
+import kevin from "../../images/kevin.optimized.webp"
+import sophia from "../../images/sophia.optimized.webp"
 import james from "../../images/james.webp"
 
 const testimonials = [

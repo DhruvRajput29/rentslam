@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import "../../Styles/HomeComponents/RentalSearch.css";
 
-import background from "../../images/rental-background.webp";
+import background from "../../images/rental-background.optimized.webp";
 import arrow from "../../svgs/Vector.svg";
 
 const RentalSearch = () => {

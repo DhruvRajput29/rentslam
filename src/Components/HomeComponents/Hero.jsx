@@ -11,7 +11,7 @@ import clock from "../../svgs/herosection/clock1.svg";
 import medal from "../../svgs/herosection/medal.svg";
 import whatsapp from "../../svgs/herosection/whatsapp1.svg";
 
-import herosection from "../../images/hero-section.webp";
+import herosection from "../../images/hero-section.optimized.webp";
 
 const Hero = () => {
     const [city, setCity] = useState("");

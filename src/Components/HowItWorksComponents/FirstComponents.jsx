@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import step1 from "../../svgs/HowItWorksComponents/step1.svg";
 import step2 from "../../svgs/HowItWorksComponents/step2.svg";
 import step3 from "../../svgs/HowItWorksComponents/step3.svg";
-import bgimg from "../../images/HowitworkdPage/Image.webp";
+import bgimg from "../../images/HowitworkdPage/Image.optimized.webp";
 
 import "../../Styles/HowItWorksComponents/FirstComponents.css";
 

@@ -1,4 +1,4 @@
-import bgimg from "../../images/CityComponents/firstcomponents/Image (3).webp"
+import bgimg from "../../images/CityComponents/firstcomponents/Image (3).optimized.webp"
 import icon1 from "../../svgs/CityComponents/cityfirstcomponents/Content.svg"
 import icon2 from "../../svgs/CityComponents/cityfirstcomponents/Content-1.svg"
 import icon3 from "../../svgs/CityComponents/cityfirstcomponents/Content-2.svg"

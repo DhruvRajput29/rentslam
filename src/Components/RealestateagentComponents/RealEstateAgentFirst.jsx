@@ -4,7 +4,7 @@ import second from "../../svgs/RealestateagentPage/Content-1.svg";
 import third from "../../svgs/RealestateagentPage/Content-2.svg";
 import fourth from "../../svgs/RealestateagentPage/Content-3.svg";
 
-import bgimg from "../../images/RealestateagentPage/Image (1).webp";
+import bgimg from "../../images/RealestateagentPage/Image (1).optimized.webp";
 
 import "../../Styles/RealestateagentComponents/RealEstateAgentFirst.css";
 

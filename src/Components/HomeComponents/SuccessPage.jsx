@@ -6,10 +6,10 @@ import arrow from "../../svgs/Vector.svg";
 import Reviews from "../CommonComponents/Reviews";
 
 import one from "../../images/successslider/1.webp";
-import two from "../../images/successslider/2.webp";
+import two from "../../images/successslider/2.optimized.webp";
 import three from "../../images/successslider/3.webp";
-import four from "../../images/successslider/4.webp";
-import five from "../../images/successslider/5.webp";
+import four from "../../images/successslider/4.optimized.webp";
+import five from "../../images/successslider/5.optimized.webp";
 import { Link } from "react-router-dom";
 
 const testimonials = [

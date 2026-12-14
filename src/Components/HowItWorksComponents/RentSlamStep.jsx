@@ -2,7 +2,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import "../../Styles/HowItWorksComponents/RentSlamStep.css";
 
-import iphone from "../../svgs/iPhone 14.svg";
+import iphone from "../../svgs/iPhone 14.min.svg";
 
 const steps = [
     {

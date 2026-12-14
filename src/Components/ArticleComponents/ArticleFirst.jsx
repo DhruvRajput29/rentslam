@@ -1,5 +1,5 @@
     import "../../Styles/ArticleComponents/ArticleFirst.css"
-    import bgimg from "../../images/ArticleComponents/Image (2).webp"
+    import bgimg from "../../images/ArticleComponents/Image (2).optimized.webp"
     const ArticleFirst = () => {
         return (
             <>

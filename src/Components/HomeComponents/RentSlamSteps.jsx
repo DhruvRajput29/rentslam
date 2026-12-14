@@ -2,8 +2,8 @@
 import React, { useEffect, useState, useRef } from "react";
 import "../../Styles/HomeComponents/RentSlamSteps.css";
 
-import iphone from "../../svgs/iPhone 14.svg";
-import macbook from "../../svgs/Device - Macbook Pro.svg";
+import iphone from "../../svgs/iPhone 14.min.svg";
+import macbook from "../../svgs/Device - Macbook Pro.min.svg";
 
 const steps = [
     {
