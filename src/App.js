@@ -1,27 +1,27 @@
 
 import './App.css';
-
+import React, { Suspense, lazy } from 'react';
 
 import Navbar from './Layout/Navbar';
 import Footer from './Layout/Footer';
-
 import { Route, Routes } from 'react-router-dom';
-
-import HomePage from './Pages/HomePage.jsx';
-import HowitworksPage from './Pages/HowItWorksPage.jsx';
 import Scrolltotop from './Components/ScrollToTop.jsx';
-import PricingPage from './Pages/PricingPage';
-import AboutPage from './Pages/AboutPage';
-import RealestateagentsPage from './Pages/RealEstateAgentsPage.jsx';
-import RealestateagentPage from './Pages/RealEstateAgentPage.jsx';
-import RentoutyourplacePage from './Pages/RentOutYourPlacePage.jsx';
-import KnowledgebasePage from './Pages/KnowledgeBasePage.jsx';
-import ArticlePage from './Pages/ArticlePage';
-import FaqPage from './Pages/FaqPage';
-import ContactPage from './Pages/ContactPage';
-import CityoverviewPage from './Pages/CityOverviewPage.jsx';
-import TestimonalsPage from './Pages/TestimonialsPage.jsx';
-import CityPage from './Pages/CityPage';
+
+// Lazy-loaded pages
+const HomePage = lazy(() => import('./Pages/HomePage.jsx'));
+const HowitworksPage = lazy(() => import('./Pages/HowItWorksPage.jsx'));
+const PricingPage = lazy(() => import('./Pages/PricingPage'));
+const AboutPage = lazy(() => import('./Pages/AboutPage'));
+const RealestateagentsPage = lazy(() => import('./Pages/RealEstateAgentsPage.jsx'));
+const RealestateagentPage = lazy(() => import('./Pages/RealEstateAgentPage.jsx'));
+const RentoutyourplacePage = lazy(() => import('./Pages/RentOutYourPlacePage.jsx'));
+const KnowledgebasePage = lazy(() => import('./Pages/KnowledgeBasePage.jsx'));
+const ArticlePage = lazy(() => import('./Pages/ArticlePage'));
+const FaqPage = lazy(() => import('./Pages/FaqPage'));
+const ContactPage = lazy(() => import('./Pages/ContactPage'));
+const CityoverviewPage = lazy(() => import('./Pages/CityOverviewPage.jsx'));
+const TestimonalsPage = lazy(() => import('./Pages/TestimonialsPage.jsx'));
+const CityPage = lazy(() => import('./Pages/CityPage.jsx'));
 
 function App() {
     return (
@@ -30,22 +30,24 @@ function App() {
 
             <Navbar />
 
-            <Routes>
-                <Route path='/' element={<HomePage />} />
-                <Route path='/how-it-works' element={<HowitworksPage />} />
-                <Route path='/pricing' element={<PricingPage />} />
-                <Route path='/real-estate-agents' element={<RealestateagentsPage />} />
-                <Route path='/about-us' element={<AboutPage />} />
-                <Route path='/real-estate-agent' element={<RealestateagentPage />} />
-                <Route path='/rent-out-your-place' element={<RentoutyourplacePage />} />
-                <Route path='/knowledgebase' element={<KnowledgebasePage />} />
-                <Route path='/article' element={<ArticlePage />} />
-                <Route path='/faq' element={<FaqPage />} />
-                <Route path='/contact' element={<ContactPage />} />
-                <Route path='/cityoverview' element={<CityoverviewPage />} />
-                <Route path='/testimonals' element={<TestimonalsPage />} />
-                <Route path='/city' element={<CityPage />} />
-            </Routes>
+            <Suspense fallback={null}>
+                <Routes>
+                    <Route path='/' element={<HomePage />} />
+                    <Route path='/how-it-works' element={<HowitworksPage />} />
+                    <Route path='/pricing' element={<PricingPage />} />
+                    <Route path='/real-estate-agents' element={<RealestateagentsPage />} />
+                    <Route path='/about-us' element={<AboutPage />} />
+                    <Route path='/real-estate-agent' element={<RealestateagentPage />} />
+                    <Route path='/rent-out-your-place' element={<RentoutyourplacePage />} />
+                    <Route path='/knowledgebase' element={<KnowledgebasePage />} />
+                    <Route path='/article' element={<ArticlePage />} />
+                    <Route path='/faq' element={<FaqPage />} />
+                    <Route path='/contact' element={<ContactPage />} />
+                    <Route path='/cityoverview' element={<CityoverviewPage />} />
+                    <Route path='/testimonals' element={<TestimonalsPage />} />
+                    <Route path='/city' element={<CityPage />} />
+                </Routes>
+            </Suspense>
 
             <Footer />
         </>
