@@ -132,11 +132,11 @@ body {
 ======================================== */
 
 
-@media(max-width:1030px) {
+@media(max-width:1040px) {
     :root {
 
-        --font-component-title: 3rem;
-        --font-component-paragraph: 0.9rem;
+        --font-component-title: 2.5rem;
+        --font-component-paragraph: 0.8rem;
     }
 
     .common-btn {
