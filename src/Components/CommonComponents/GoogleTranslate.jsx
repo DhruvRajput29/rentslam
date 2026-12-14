@@ -50,13 +50,32 @@ const GoogleTranslate = () => {
             );
         };
 
-        const script = document.createElement("script");
+        // Load the widget only when the visitor first interacts with the page
+        const events = ["pointerdown", "pointermove", "keydown", "scroll", "touchstart"];
+        const removeListeners = () =>
+            events.forEach((name) => window.removeEventListener(name, loadScript));
 
-        script.id = "google-translate-script";
-        script.src =
-            "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+        function loadScript() {
+            removeListeners();
+            if (document.getElementById("google-translate-script")) return;
 
-        document.body.appendChild(script);
+            const script = document.createElement("script");
+            script.id = "google-translate-script";
+            script.src =
+                "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+            document.body.appendChild(script);
+        }
+
+        // Returning visitors who already chose a language get it right away
+        if (document.cookie.includes("googtrans=")) {
+            loadScript();
+        } else {
+            events.forEach((name) =>
+                window.addEventListener(name, loadScript, { passive: true })
+            );
+        }
+
+        return removeListeners;
     }, []);
 
     return <div id="google_translate_element"></div>;

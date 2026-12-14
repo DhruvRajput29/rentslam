@@ -40,7 +40,7 @@ const Footer = () => {
                         {/* LOGO */}
                         <div className="footer-brand">
                             <NavLink to="#home">
-                                <img  src={logo} alt="RentSlam" />
+                                <img  src={logo} width="152" height="25" alt="RentSlam" />
                             </NavLink>
                         </div>
 

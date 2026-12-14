@@ -3,7 +3,7 @@ import React, { useState } from "react";
 
 import Heroslider from "./HeroSlider.jsx";
 import Reviews from "../CommonComponents/Reviews";
-
+import bgimg from "../../images/hero-section.webp"
 import "../../Styles/HomeComponents/Hero.css";
 
 import arrow from "../../svgs/Vector.svg";
@@ -11,7 +11,6 @@ import clock from "../../svgs/herosection/clock1.svg";
 import medal from "../../svgs/herosection/medal.svg";
 import whatsapp from "../../svgs/herosection/whatsapp1.svg";
 
-import herosection from "../../images/hero-section.optimized.webp";
 
 const Hero = () => {
     const [city, setCity] = useState("");
@@ -107,6 +106,8 @@ const Hero = () => {
 
                                     <img alt=""
                                         src={arrow}
+                                        width="10"
+                                        height="10"
                                         
                                         className="inputbtn-img"
                                     />
@@ -122,7 +123,10 @@ const Hero = () => {
 
                         <img 
                             className="hero-main-image"
-                            src={herosection}
+                            src={bgimg}
+                            width="484"
+                            height="575"
+                            fetchPriority="high"
                             alt="Rental living room"
                         />
 

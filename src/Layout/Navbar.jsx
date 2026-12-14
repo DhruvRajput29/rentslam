@@ -103,7 +103,7 @@ const Navbar = () => {
                 className="navbar-logo"
                 onClick={closeMenu}
             >
-                <img  src={logo} alt="RentSlam Logo" />
+                <img  src={logo} width="152" height="25" alt="RentSlam Logo" />
             </NavLink>
 
             {/* NAVIGATION LINKS */}
@@ -135,7 +135,7 @@ const Navbar = () => {
                         onClick={closeMenu}
                     >
                         <span>Start Now</span>
-                        <img alt="" src={arrow}  />
+                        <img alt="" src={arrow} width="10" height="10"  />
                     </NavLink>
 
                     <CountrySelector />
@@ -164,7 +164,7 @@ const Navbar = () => {
                     <span>Start Now</span>
 
                     <img alt=""
-                        src={arrow}
+                        src={arrow} width="10" height="10"
                         className="commonbtn-img"
                         
                     />

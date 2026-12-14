@@ -6,7 +6,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("./assets/fonts/Inter/static/Inter_18pt-Regular.ttf") format("truetype");
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Regular.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -14,7 +14,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("./assets/fonts/Inter/static/Inter_18pt-Medium.ttf") format("truetype");
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Medium.woff2") format("woff2");
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -22,7 +22,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("./assets/fonts/Inter/static/Inter_18pt-Bold.ttf") format("truetype");
+    src: url("./assets/fonts/Inter/static/Inter_18pt-Bold.woff2") format("woff2");
     font-weight: 700;
     font-style: normal;
     font-display: swap;
@@ -32,7 +32,7 @@
 
 @font-face {
     font-family: "Fredoka One";
-    src: url("./assets/fonts/fredoka-one/static/fredoka-one-latin-400-normal.ttf") format("truetype");
+    src: url("./assets/fonts/fredoka-one/static/fredoka-one-latin-400-normal.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
