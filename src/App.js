@@ -1,5 +1,11 @@
 
 import './App.css';
+// Shared component styles
+import './Styles/HomeComponents/HowItWorks.css';
+import './Styles/HomeComponents/SuccessPage.css';
+import './Styles/HomeComponents/Comparison.css';
+import './Styles/HomeComponents/RentalSearch.css';
+import './Components/CommonComponents/Reviews.css';
 import React, { Suspense, lazy } from 'react';
 
 import Navbar from './Layout/Navbar';
