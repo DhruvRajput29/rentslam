@@ -13,13 +13,10 @@ const GoogleTranslate = () => {
                     pageLanguage: "en",
                     includedLanguages: [
                         "en",  // English
-                        "de",  // German
-                        "fr",  // French
                         "nl",  // Dutch
                         "es",  // Spanish
                         "it",  // Italian
                         "pt",  // Portuguese
-                        "ru",  // Russian
                         "zh-CN", // Chinese (Simplified)
                         "zh-TW", // Chinese (Traditional)
                         "ja",  // Japanese
@@ -28,28 +25,20 @@ const GoogleTranslate = () => {
                         "gu",  // Gujarati
                         "mr",  // Marathi
                         "bn",  // Bengali
-                        "ta",  // Tamil
-                        "te",  // Telugu
                         "ar",  // Arabic
                         "tr",  // Turkish
-                        "pl",  // Polish
                         "uk",  // Ukrainian
                         "sv",  // Swedish
                         "da",  // Danish
                         "no",  // Norwegian
                         "fi",  // Finnish
-                        "el",  // Greek
                         "he",  // Hebrew
                         "th",  // Thai
-                        "vi",  // Vietnamese
                         "id",  // Indonesian
-                        "ms",  // Malay
                         "ur",  // Urdu
                         "fa",  // Persian
                         "ro",  // Romanian
                         "cs",  // Czech
-                        "hu",  // Hungarian
-                        "bg",  // Bulgarian
                         "hr",  // Croatian
                         "sr",  // Serbian
                         "sk",  // Slovak
