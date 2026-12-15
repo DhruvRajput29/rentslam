@@ -145,6 +145,7 @@ const Navbar = () => {
 
             {/* RIGHT SIDE */}
             <div className="navbar-actions">
+                <CountrySelector />
 
                 <NavLink
                     to="/login"
@@ -154,7 +155,6 @@ const Navbar = () => {
                     Login
                 </NavLink>
 
-                <CountrySelector />
 
                 <NavLink
                     to="/pricing"

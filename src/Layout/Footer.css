@@ -20,7 +20,8 @@
     width: 100%;
     max-width: 82rem;
     margin-inline: auto;
-    padding-block: 5rem;
+    padding-top: 5rem;
+    padding-bottom: 2rem;
     box-sizing: border-box;
 }
 

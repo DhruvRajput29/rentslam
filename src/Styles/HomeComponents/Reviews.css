@@ -85,6 +85,12 @@
     object-fit: contain;
     flex-shrink: 0;
 }
+.reviews-section .reviewicon, .reviews-section .google-icon {
+    transition: transform 0.3s ease-in-out;
+}
+.reviews-section .reviewicon:hover, .reviews-section .google-icon:hover {
+    transform: scale(1.1);
+}
 
 .reviews-section .rating-row h2 {
     margin: 0;

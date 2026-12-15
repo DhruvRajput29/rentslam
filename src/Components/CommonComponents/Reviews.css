@@ -1,4 +1,3 @@
-
 /* ========================================
    REVIEWS CONTAINER
 ======================================== */
@@ -28,14 +27,14 @@
     white-space: nowrap;
 }
 
-.reviews-trustpilot > span,
-.reviews-google > span {
+.reviews-trustpilot>span,
+.reviews-google>span {
     font-weight: 800;
     flex-shrink: 0;
     color: grey;
 }
 
-.reviews-trustpilot > span {
+.reviews-trustpilot>span {
     font-size: 1rem;
 }
 
@@ -44,7 +43,7 @@
 }
 
 .reviews-trustpilot span:nth-child(3),
-.reviews-google > span {
+.reviews-google>span {
     font-size: 0.75rem;
     color: grey;
 }
@@ -63,8 +62,8 @@
    REVIEW BRAND IMAGES
 ======================================== */
 
-.reviews-trustpilot > img:not(:last-child),
-.reviews-google > img:not(:last-child) {
+.reviews-trustpilot>img:not(:last-child),
+.reviews-google>img:not(:last-child) {
     display: block;
     width: 1.5rem;
     height: 1.5rem;
@@ -76,14 +75,20 @@
    ARROW IMAGES
 ======================================== */
 
-.reviews-trustpilot > img:last-child,
-.reviews-google > img:last-child {
+.reviews-trustpilot>img:last-child,
+.reviews-google>img:last-child {
     display: block;
     width: 1.5rem;
     height: 1.5rem;
     object-fit: contain;
     flex-shrink: 0;
     margin-left: 0.2rem;
+     transition: transform 0.3s ease-in-out;
+}
+
+.reviews-trustpilot>img:last-child:hover,
+.reviews-google>img:last-child:hover {
+    transform: scale(1.15);
 }
 
 /* ========================================
@@ -111,14 +116,14 @@
         gap: 0.7rem 1rem;
     }
 
-    .reviews-trustpilot > img:not(:last-child),
-    .reviews-google > img:not(:last-child) {
+    .reviews-trustpilot>img:not(:last-child),
+    .reviews-google>img:not(:last-child) {
         width: 1.4rem;
         height: 1.4rem;
     }
 
-    .reviews-trustpilot > img:last-child,
-    .reviews-google > img:last-child {
+    .reviews-trustpilot>img:last-child,
+    .reviews-google>img:last-child {
         width: 1.4rem;
         height: 1.4rem;
     }
@@ -141,14 +146,14 @@
         gap: 0.35rem;
     }
 
-    .reviews-trustpilot > img:not(:last-child),
-    .reviews-google > img:not(:last-child) {
+    .reviews-trustpilot>img:not(:last-child),
+    .reviews-google>img:not(:last-child) {
         width: 1.1rem;
         height: 1.1rem;
     }
 
-    .reviews-trustpilot > img:last-child,
-    .reviews-google > img:last-child {
+    .reviews-trustpilot>img:last-child,
+    .reviews-google>img:last-child {
         width: 1.1rem;
         height: 1.1rem;
     }
@@ -163,7 +168,7 @@
     }
 
     .reviews-trustpilot span:nth-child(3),
-    .reviews-google > span,
+    .reviews-google>span,
     .reviews-google .reviews-count {
         font-size: 0.6rem;
     }
@@ -186,19 +191,19 @@
         gap: 0.3rem;
     }
 
-    .reviews-trustpilot > img:not(:last-child),
-    .reviews-google > img:not(:last-child) {
+    .reviews-trustpilot>img:not(:last-child),
+    .reviews-google>img:not(:last-child) {
         width: 0.9rem;
         height: 0.9rem;
     }
 
-    .reviews-trustpilot > img:last-child,
-    .reviews-google > img:last-child {
+    .reviews-trustpilot>img:last-child,
+    .reviews-google>img:last-child {
         width: 0.9rem;
         height: 0.9rem;
     }
 
-    .reviews-trustpilot > span {
+    .reviews-trustpilot>span {
         font-size: 0.85rem;
     }
 
@@ -207,7 +212,7 @@
     }
 
     .reviews-trustpilot span:nth-child(3),
-    .reviews-google > span,
+    .reviews-google>span,
     .reviews-google .reviews-count {
         font-size: 0.58rem;
     }
@@ -234,19 +239,19 @@
         gap: 0.25rem;
     }
 
-    .reviews-trustpilot > img:not(:last-child),
-    .reviews-google > img:not(:last-child) {
+    .reviews-trustpilot>img:not(:last-child),
+    .reviews-google>img:not(:last-child) {
         width: 0.8rem;
         height: 0.8rem;
     }
 
-    .reviews-trustpilot > img:last-child,
-    .reviews-google > img:last-child {
+    .reviews-trustpilot>img:last-child,
+    .reviews-google>img:last-child {
         width: 0.8rem;
         height: 0.8rem;
     }
 
-    .reviews-trustpilot > span {
+    .reviews-trustpilot>span {
         font-size: 0.75rem;
     }
 
@@ -255,7 +260,7 @@
     }
 
     .reviews-trustpilot span:nth-child(3),
-    .reviews-google > span,
+    .reviews-google>span,
     .reviews-google .reviews-count {
         font-size: 0.55rem;
     }
